@@ -1,40 +1,19 @@
 import Anthropic from "@anthropic-ai/sdk";
 import * as readline from "node:readline/promises";
 import { stdin as input, stdout as output } from "node:process";
+import { addMessage, createMessage, getTextFromMessage } from "./utils";
 
-type Role = "user" | "assistant";
-
-const client = new Anthropic();
 const model = "claude-haiku-4-5";
+const systemPrompt = `You are a JS engineer who writes very consise code`;
 
 const rl = readline.createInterface({
   input,
   output,
 });
 
-const addMessage = ({
-  messages,
-  role,
-  text,
-}: {
-  messages: Anthropic.MessageParam[];
-  role: Role;
-  text: string;
-}) => {
-  messages.push({ role, content: text });
-};
-
-const chat = async (messages: Anthropic.MessageParam[]) => {
-  const message = await client.messages.create({
-    model,
-    max_tokens: 1000,
-    messages,
-  });
-  const block = message.content[0];
-  if (block.type === "text") {
-    return block.text;
-  }
-  return "";
+const chat = async (messages: Anthropic.MessageParam[], system?: string) => {
+  const message = await createMessage(messages, system);
+  return getTextFromMessage(message);
 };
 
 const messages: Anthropic.MessageParam[] = [];
@@ -43,8 +22,10 @@ while (true) {
   const userInpiut = await rl.question("Ви: ");
   if (userInpiut.trim().toLowerCase() === "exit") break;
 
+  if (!userInpiut.trim()) continue;
+
   addMessage({ messages, role: "user", text: userInpiut });
-  const answer = await chat(messages);
+  const answer = await chat(messages, systemPrompt);
   console.log("Claude: ", answer);
   addMessage({ messages, role: "assistant", text: answer });
 }
