@@ -12,7 +12,7 @@ const rl = readline.createInterface({
 });
 
 const chat = async (messages: Anthropic.MessageParam[], system?: string) => {
-  const message = await createMessage(messages, system);
+  const message = await createMessage({ messages, system });
   return getTextFromMessage(message);
 };
 
