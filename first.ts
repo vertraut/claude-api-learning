@@ -39,21 +39,6 @@ const chat = async (messages: Anthropic.MessageParam[]) => {
 
 const messages: Anthropic.MessageParam[] = [];
 
-// addMessage({
-//   messages,
-//   role: "user",
-//   text: "Tell me one fact about Stive Jobs",
-// });
-
-// const answer = await chat(messages);
-
-// addMessage({ messages, role: "assistant", text: answer });
-
-// addMessage({ messages, role: "user", text: "Please add one more fact" });
-
-// const answer2 = await chat(messages);
-// addMessage({ messages, role: "assistant", text: answer2 });
-
 while (true) {
   const userInpiut = await rl.question("Ви: ");
   if (userInpiut.trim().toLowerCase() === "exit") break;
