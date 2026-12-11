@@ -6,7 +6,7 @@ const messages: Anthropic.MessageParam[] = [];
 addMessage({
   messages,
   role: "user",
-  text: "Tell me a short story about a dragon",
+  text: "Tell me about the frontend engineering role",
 });
 
 const stream = await createStream({
@@ -21,4 +21,5 @@ for await (const chunk of stream) {
     process.stdout.write(chunk.delta.text);
   }
 }
-console.log();
+
+const finalMessage = await stream.finalMessage();

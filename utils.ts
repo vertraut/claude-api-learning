@@ -6,6 +6,7 @@ type CreateMessageParams = {
   messages: Anthropic.MessageParam[];
   system?: string;
   model?: string;
+  stop_sequences?: string[];
 };
 
 const client = new Anthropic();
@@ -26,24 +27,28 @@ export const createMessage = ({
   messages,
   system = "",
   model = "claude-haiku-4-5",
+  stop_sequences = [],
 }: CreateMessageParams) =>
   client.messages.create({
     model,
     max_tokens: 1000,
     messages,
     system,
+    stop_sequences,
   });
 
 export const createStream = ({
   messages,
   system = "",
   model = "claude-haiku-4-5",
+  stop_sequences = [],
 }: CreateMessageParams) =>
   client.messages.stream({
     model,
     max_tokens: 1000,
     messages,
     system,
+    stop_sequences,
   });
 
 export const getTextFromMessage = (message: Anthropic.Message): string =>
