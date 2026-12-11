@@ -1,7 +1,11 @@
 import Anthropic from "@anthropic-ai/sdk";
 import * as readline from "node:readline/promises";
 import { stdin as input, stdout as output } from "node:process";
-import { addMessage, createMessage, getTextFromMessage } from "./utils";
+import {
+  addMessage,
+  createMessage,
+  getTextFromMessage,
+} from "./utils/anthropic";
 
 const model = "claude-haiku-4-5";
 const systemPrompt = `You are a JS engineer who writes very consise code`;

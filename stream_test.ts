@@ -1,5 +1,5 @@
 import type Anthropic from "@anthropic-ai/sdk";
-import { addMessage, createStream } from "./utils";
+import { addMessage, createStream } from "./utils/anthropic";
 
 const messages: Anthropic.MessageParam[] = [];
 

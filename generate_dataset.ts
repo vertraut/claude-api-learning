@@ -1,7 +1,11 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import { writeFile } from "node:fs/promises";
 
-import { addMessage, createMessage, getTextFromMessage } from "./utils";
+import {
+  addMessage,
+  createMessage,
+  getTextFromMessage,
+} from "./utils/anthropic";
 
 const messages: Anthropic.MessageParam[] = [];
 
