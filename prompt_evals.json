@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a regular expression to validate an AWS S3 bucket name according to AWS naming rules (3-63 characters, lowercase letters, numbers, hyphens, must start and end with letter or number)"
+  },
+  {
+    "task": "Write a Python function that takes an AWS IAM policy JSON string as input and returns a list of all the actions (Action field values) that are allowed in the policy"
+  },
+  {
+    "task": "Write a JSON object that represents a valid AWS CloudFormation template for creating a single S3 bucket with versioning enabled and public access blocked"
+  }
+]
