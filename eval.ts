@@ -3,6 +3,7 @@ import {
   addMessage,
   createMessage,
   getTextFromMessage,
+  runSinglePrompt,
 } from "./utils/anthropic";
 
 import dataset from "./data/prompt_evals_dataset.json";
@@ -15,13 +16,7 @@ const runPrompt = async (test_case: TestCase) => {
     ${test_case["task"]}
   `;
 
-  const messages: Anthropic.MessageParam[] = [];
-
-  addMessage({ messages, role: "user", text: prompt });
-
-  const res = await createMessage({ messages });
-
-  return getTextFromMessage(res);
+  return runSinglePrompt(prompt);
 };
 
 const runTestCase = async (test_case: TestCase) => {

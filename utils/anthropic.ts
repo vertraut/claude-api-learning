@@ -55,3 +55,13 @@ export const getTextFromMessage = (message: Anthropic.Message): string =>
   message.content
     .map((block) => (block.type === "text" ? block.text : ""))
     .join("");
+
+export const runSinglePrompt = async (prompt: string) => {
+  const messages: Anthropic.MessageParam[] = [];
+
+  addMessage({ messages, role: "user", text: prompt });
+
+  const res = await createMessage({ messages });
+
+  return getTextFromMessage(res);
+};

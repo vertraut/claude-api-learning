@@ -5,9 +5,8 @@ import {
   addMessage,
   createMessage,
   getTextFromMessage,
+  runSinglePrompt,
 } from "./utils/anthropic";
-
-const messages: Anthropic.MessageParam[] = [];
 
 const generate_dataset = async () => {
   const prompt = `
@@ -31,20 +30,10 @@ Example output:
 Please generate 3 objects.
 `;
 
-  addMessage({
-    messages,
-    role: "user",
-    text: prompt,
-  });
-
-  const res = await createMessage({
-    messages,
-  });
-
-  return getTextFromMessage(res);
+  return runSinglePrompt(prompt);
 };
 
 const res = await generate_dataset();
 
-await writeFile("prompt_evals.json", JSON.stringify(res));
-console.log("Збережено в prompt_evals.json");
+await writeFile("prompt_evals_dataset.json", JSON.stringify(res));
+console.log("Збережено в prompt_evals_dataset.json");
