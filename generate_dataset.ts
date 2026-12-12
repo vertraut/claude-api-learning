@@ -46,5 +46,5 @@ Please generate 3 objects.
 
 const res = await generate_dataset();
 
-await writeFile("prompt_evals.json", res);
+await writeFile("prompt_evals.json", JSON.stringify(res));
 console.log("Збережено в prompt_evals.json");
