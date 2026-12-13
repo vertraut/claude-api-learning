@@ -65,3 +65,11 @@ export const runSinglePrompt = async (prompt: string) => {
 
   return getTextFromMessage(res);
 };
+
+export const stripCodeFence = (text: string): string => {
+  return text
+    .trim()
+    .replace(/^```[\w-]*\s*\n?/, "")
+    .replace(/\n?```$/, "")
+    .trim();
+};

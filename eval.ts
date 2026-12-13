@@ -1,14 +1,9 @@
-import Anthropic from "@anthropic-ai/sdk";
-import {
-  addMessage,
-  createMessage,
-  getTextFromMessage,
-  runSinglePrompt,
-} from "./utils/anthropic";
+import { runSinglePrompt, stripCodeFence } from "./utils/anthropic";
 
 import dataset from "./data/prompt_evals_dataset.json";
+import { gradeSyntax } from "./utils/codeGrade";
 
-type TestCase = { task: string; formats: string };
+type TestCase = { task: string; format: string; solution_criteria: string };
 
 const gradeByModel = (testCase: TestCase, output: string) => {
   const prompt = `
@@ -27,6 +22,11 @@ const gradeByModel = (testCase: TestCase, output: string) => {
     <solution>
     ${output}
     </solution>
+
+   Criteria you should use to evaluate the solution:
+    <criteria>
+    ${testCase.solution_criteria}
+    </criteria>
 
     Output Format
     Provide your evaluation as a structured JSON object with the following fields, in this specific order:
@@ -51,37 +51,44 @@ const gradeByModel = (testCase: TestCase, output: string) => {
 const runPrompt = async (test_case: TestCase) => {
   const prompt = `
     Please solve the following task
+    Do not wrap it in \`\`\` or any other markdown. For example, do not respond with \`\`\`json { ... } \`\`\`, \`\`\`javascript etc. Respond with the raw json or code only, with no code fences. Give me the answer without markdown formatting such as \`\`\` or any other formatting.
+
     ${test_case["task"]}
+
+    * Resond only snippet without markdown formatting
+    * Respond only with JavaScript, JSON, or a plain Regex
+    * Do not add any comments or commentary or explanation
   `;
 
-  return runSinglePrompt(prompt);
+  const promtResult = await runSinglePrompt(prompt);
+
+  return stripCodeFence(promtResult);
 };
 
 const runTestCase = async (test_case: TestCase) => {
   const output = await runPrompt(test_case);
 
-  //Grading
-  const modelGrade = await gradeByModel(test_case, output);
-  const { reasoning, score } = JSON.parse(modelGrade);
+  console.log(output);
+
+  // Grading
+  const modelGrade = JSON.parse(await gradeByModel(test_case, output));
+  const syntaxScore = gradeSyntax(output, test_case.format);
+  const modelScore = modelGrade.score;
+  const modelReasoning = modelGrade.reasoning;
+  const score = (modelScore + syntaxScore) / 2;
 
   return {
     output,
     test_case,
     score,
-    reasoning,
+    reasoning: modelReasoning,
   };
 };
 
 const runEval = async (dataset: TestCase[]) => {
-  // const result = await Promise.all(
-  //   dataset.map(async (testCase) => {
-  //     const testCaseResult = await runTestCase(testCase);
-  //     return testCaseResult;
-  //   }),
-  // );
-
   const results = [];
   let totalScore = 0;
+
   for (const testCase of dataset) {
     const testCaseResult = await runTestCase(testCase);
     console.log("---Test Case Result--- ", testCaseResult);
