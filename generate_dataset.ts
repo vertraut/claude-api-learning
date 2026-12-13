@@ -23,4 +23,6 @@ Example output:
 Please generate 3 objects.
 `;
 
-evaluator.generateDataset(prompt);
+const path = "data/prompt_evals_dataset.json";
+
+evaluator.generateDataset(prompt, path);
