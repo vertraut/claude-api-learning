@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180",
+      "weight": "65",
+      "goal": "maintain weight",
+      "restrictions": "vegetarian, gluten-free"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus snacks for a single day",
+      "All meals and snacks are vegetarian and gluten-free with no animal products or gluten-containing ingredients",
+      "Nutritional content supports endurance running and weight maintenance for a 65kg athlete (approximately 2400-2800 calories with adequate protein)",
+      "Plan is concise and actionable with specific foods and portions listed"
+    ],
+    "task_description": "\nWrite a compact, concise 1 day meal plan for a single athlete\n",
+    "scenario": "Testing with an athlete requiring multiple dietary restrictions: A tall, lightweight endurance runner (180cm, 65kg) aiming to maintain weight while following both vegetarian and gluten-free diets to verify the prompt can balance nutritional completeness with competing constraints"
+  },
+  {
+    "prompt_inputs": {
+      "height": "175",
+      "weight": "95",
+      "goal": "gain muscle",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan includes at least 4-5 meals/snacks distributed throughout the day to support muscle gain",
+      "Total daily calories are in a surplus of approximately 300-500 calories above maintenance for a 95kg athlete",
+      "Protein is distributed across meals with at least 25-35g per meal to support muscle protein synthesis",
+      "Meals are compact and concise, presented as a single day plan without excessive detail"
+    ],
+    "task_description": "\nWrite a compact, concise 1 day meal plan for a single athlete\n",
+    "scenario": "Testing with an athlete in a bulking phase: A shorter, heavier strength athlete (175cm, 95kg) with a 'gain muscle' goal and no restrictions to assess whether the meal plan provides sufficient caloric surplus and protein distribution across meals"
+  },
+  {
+    "prompt_inputs": {
+      "height": "188",
+      "weight": "100",
+      "goal": "lose weight",
+      "restrictions": "dairy-free"
+    },
+    "solution_criteria": [
+      "Meal plan creates a caloric deficit appropriate for safe weight loss (500-750 kcal below estimated TDEE)",
+      "All meals and snacks are dairy-free with no milk, cheese, yogurt, or butter included",
+      "Provides adequate protein (at least 1.6g per kg body weight) to preserve muscle during weight loss",
+      "Includes 3 meals and 1-2 snacks structured for a single day with realistic, specific food items"
+    ],
+    "task_description": "\nWrite a compact, concise 1 day meal plan for a single athlete\n",
+    "scenario": "Testing with an athlete managing weight loss: A taller athlete (188cm, 100kg) with a 'lose weight' goal and dairy-free requirement to evaluate whether the prompt creates a realistic caloric deficit while maintaining adequate nutrition and accommodating the restriction"
+  }
+]
