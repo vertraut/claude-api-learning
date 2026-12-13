@@ -1,4 +1,6 @@
-import evaluator from "./evaluator";
+import { writeFile } from "node:fs/promises";
+
+import { runSinglePrompt } from "./utils/anthropic";
 
 const prompt = `
 Generate a evaluation dataset for a prompt evaluation. The dataset will be used to evaluate prompts
@@ -23,6 +25,11 @@ Example output:
 Please generate 3 objects.
 `;
 
-const path = "data/prompt_evals_dataset.json";
+const generate_dataset = async (prompt: string) => {
+  return runSinglePrompt(prompt);
+};
 
-evaluator.generateDataset(prompt, path);
+const res = await generate_dataset(prompt);
+
+await writeFile("data/prompt_evals_dataset.json", JSON.stringify(res));
+console.log("Збережено в data/prompt_evals_dataset.json");
