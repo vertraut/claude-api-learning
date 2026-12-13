@@ -1,9 +1,6 @@
-import { writeFile } from "node:fs/promises";
+import evaluator from "./evaluator";
 
-import { runSinglePrompt } from "./utils/anthropic";
-
-const generate_dataset = async () => {
-  const prompt = `
+const prompt = `
 Generate a evaluation dataset for a prompt evaluation. The dataset will be used to evaluate prompts
 that generate JavaScript, JSON, or Regex specifically for AWS-related tasks. Generate an array of JSON objects,
 each representing task that requires JavaScript, JSON, or a Regex to complete.
@@ -26,10 +23,4 @@ Example output:
 Please generate 3 objects.
 `;
 
-  return runSinglePrompt(prompt);
-};
-
-const res = await generate_dataset();
-
-await writeFile("data/prompt_evals_dataset.json", JSON.stringify(res));
-console.log("Збережено в data/prompt_evals_dataset.json");
+evaluator.generateDataset(prompt);
