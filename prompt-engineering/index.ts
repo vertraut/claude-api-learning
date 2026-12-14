@@ -8,7 +8,7 @@ const DATASET_PATH = "data/one_day_meal_plan_dataset.json";
 // Промпт, який оцінюємо (навмисно слабкий)
 const runPrompt = async (testCase: TestCase) => {
   const prompt = `
-    What should this person eat?
+    Generate a one-day meal plan for an athlete that meets their dietary restrictions.
 
     - Height: ${testCase.prompt_inputs.height}
     - Weight: ${testCase.prompt_inputs.weight}

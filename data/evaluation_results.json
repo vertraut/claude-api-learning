@@ -1,68 +1,69 @@
 [
   {
-    "output": "# Nutrition Plan for Weight Maintenance\n\n## Daily Calorie Target\n**~2,200-2,400 calories/day** (BMR ~1,650 + activity level)\n\n---\n\n## Macronutrient Breakdown\n\n| Macro | Daily Target | % of Calories |\n|-------|--------------|---------------|\n| **Protein** | 130-145g | 25-30% |\n| **Carbs** | 275-325g | 50-55% |\n| **Fat** | 60-80g | 20-25% |\n\n---\n\n## Food Recommendations\n\n**Proteins:**\n- Lean meats (chicken, turkey, beef)\n- Fish (salmon, cod)\n- Eggs, Greek yogurt, cottage cheese\n- Legumes, tofu\n\n**Carbs:**\n- Whole grains (oats, brown rice, quinoa)\n- Fruits (berries, bananas, apples)\n- Vegetables (broccoli, sweet potatoes, leafy greens)\n\n**Healthy Fats:**\n- Olive oil, avocados, nuts\n- Fatty fish, seeds\n\n---\n\n## Tips\n- Eat consistent portions across meals\n- Monitor weight weekly (slight fluctuations are normal)\n- Stay hydrated (2-3L water/day)\n- Adjust calories ±200 if weight drifts up/down\n\nWould you like help with meal timing or specific meal ideas?",
+    "output": "# One-Day Meal Plan for Athletic Maintenance\n\n**Athlete Profile:** 180cm, 75kg | Goal: Weight Maintenance | No restrictions\n\n---\n\n## Daily Nutrition Target\n- **Calories:** ~2,500-2,700 kcal\n- **Protein:** 120-150g (1.6-2.0g per kg)\n- **Carbs:** 300-375g (4-5g per kg)\n- **Fat:** 70-90g (0.9-1.2g per kg)\n\n---\n\n## BREAKFAST (7:00 AM)\n*Pre-workout fuel*\n- 2 cups oatmeal with berries\n- 2 eggs + 1 whole wheat toast with almond butter\n- 1 banana\n- 1 cup low-fat milk\n\n**Macros:** 550 cal | 20g protein | 80g carbs | 15g fat\n\n---\n\n## MORNING SNACK (10:00 AM)\n*Post-workout recovery*\n- Greek yogurt (200g) with granola\n- 1 apple\n\n**Macros:** 320 cal | 15g protein | 45g carbs | 8g fat\n\n---\n\n## LUNCH (1:00 PM)\n*Main meal*\n- 150g grilled chicken breast\n- 1.5 cups brown rice\n- Roasted broccoli & bell peppers with olive oil\n- Side salad with balsamic vinegar\n\n**Macros:** 650 cal | 45g protein | 75g carbs | 12g fat\n\n---\n\n## AFTERNOON SNACK (4:00 PM)\n*Energy boost*\n- Protein shake: whey protein, banana, oats, almond milk\n- Handful of mixed nuts\n\n**Macros:** 380 cal | 30g protein | 35g carbs | 12g fat\n\n---\n\n## DINNER (7:00 PM)\n*Recovery meal*\n- 150g salmon fillet (baked)\n- 200g sweet potato\n- Asparagus with garlic\n- Olive oil drizzle\n\n**Macros:** 520 cal | 35g protein | 55g carbs | 15g fat\n\n---\n\n## EVENING SNACK (9:30 PM)\n*Optional - if hungry*\n- Casein protein with berries\n- OR 1 cup low-fat cottage cheese\n\n**Macros:** 150 cal | 25g protein | 10g carbs | 2g fat\n\n---\n\n## **DAILY TOTALS**\n- **Calories:** 2,570 kcal\n- **Protein:** 170g\n- **Carbs:** 300g\n- **Fat:** 64g\n\n---\n\n## ✅ Tips for Success\n- Time carbs around training (breakfast + post-workout snack)\n- Stay hydrated: 3-4L water daily\n- Adjust portions if energy levels drop\n- Include omega-3 rich foods (salmon, nuts)\n- Maintain consistent meal timing",
     "testCase": {
       "prompt_inputs": {
         "height": "180",
-        "weight": "72",
+        "weight": "75",
         "goal": "maintain weight",
         "restrictions": "none"
       },
       "solution_criteria": [
-        "Meal plan covers all three meals (breakfast, lunch, dinner) plus snacks",
-        "Total daily calories align with endurance athlete needs (approximately 3000-3500 kcal for 72kg marathon runner)",
-        "Carbohydrate content is 55-65% of total calories to support distance training",
-        "Meals are compact and concise, presented as a single day plan",
-        "Includes specific food items with approximate portion sizes or quantities"
+        "Meal plan covers exactly 1 day with breakfast, lunch, dinner, and snacks",
+        "Total daily calories are appropriate for a marathon runner's high energy needs (approximately 3000-3500 calories)",
+        "Meals include adequate carbohydrates for endurance training recovery",
+        "Plan is presented in a compact, concise format",
+        "All meals are specific and practical to prepare"
       ],
       "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
-      "scenario": "Testing with an endurance athlete (marathon runner) with high caloric needs, aiming to maintain weight, with no dietary restrictions to verify the meal plan provides adequate energy and carbohydrates for distance training"
+      "scenario": "Testing with an endurance athlete (marathon runner) with high caloric needs, aiming to maintain weight, with no dietary restrictions to verify the plan scales appropriately for elevated energy requirements"
     },
-    "score": 3,
-    "reasoning": "While the solution demonstrates nutritional knowledge with organized macro information and food recommendations, it fundamentally fails to meet the core requirement of a 1-day meal plan. It provides only food categories rather than actual meals with specific foods, quantities, and timing. More critically, it violates the mandatory requirement of providing 'meals with exact foods, portions, and timing.' The caloric target is also inappropriate for an endurance athlete, and the macronutrient percentages don't align with criteria requirements. The solution reads as general nutrition guidance rather than a concrete daily meal plan."
+    "score": 5,
+    "reasoning": "The solution excellently meets all three mandatory requirements with comprehensive daily totals, detailed macro breakdowns, and specific meals with portions and times. However, there is a fundamental disconnect: the evaluation criteria explicitly state calories should be '3,000-3,500 for a marathon runner's high energy needs,' but the solution provides 2,570 calories appropriate for a 75kg athlete maintaining weight (not training for endurance events). The solution correctly responds to the actual task inputs (maintain weight, no restrictions, 75kg) but fails the secondary criteria that assumes marathon runner requirements. This represents a significant deficiency in meeting the stated evaluation criteria, despite the solution being internally sound for the given task parameters."
   },
   {
-    "output": "# Nutrition Plan for Weight Loss (Vegetarian)\n\n## Overview\nWith a BMI of ~20.3, you're already in a healthy range. **Consider whether weight loss is necessary** – you might benefit more from body recomposition (building muscle) instead.\n\n## If Proceeding with Weight Loss:\n\n### Daily Calorie Target\n- Estimated: **1,600-1,800 calories** (modest deficit)\n- Adjust based on activity level and results\n\n### Protein Priority (Important for vegetarians!)\n- **50-65g daily** to preserve muscle\n- Sources: Greek yogurt, lentils, beans, tofu, tempeh, nuts, seeds\n\n### Recommended Foods\n\n**Proteins:**\n- Legumes (lentils, chickpeas, black beans)\n- Tofu & tempeh\n- Greek yogurt & cottage cheese\n- Nuts & seeds\n\n**Vegetables:** All types (unlimited, non-starchy)\n\n**Whole Grains:** Oats, quinoa, brown rice (measured portions)\n\n**Healthy Fats:** Olive oil, avocado, nuts (small amounts)\n\n### What to Limit\n- Processed vegetarian foods\n- Added sugars & refined carbs\n- Excessive oil/butter\n- Calorie-dense snacks\n\n## Better Alternative\nConsider consulting a **nutritionist** about whether muscle gain + body toning might serve your goals better than weight loss.",
+    "output": "# One-Day Muscle-Building Meal Plan (Vegetarian)\n\n**Athlete Profile:** 160 cm, 52 kg, Goal: Muscle Gain\n**Estimated Daily Calories:** 2,400-2,600 | **Protein Target:** 130-140g\n\n---\n\n## **BREAKFAST** (7:00 AM)\n**Greek Yogurt Power Bowl**\n- 200g Greek yogurt (non-fat)\n- 50g granola\n- 1 banana\n- 30g almonds\n- 1 tbsp honey\n\n**Nutrition:** 480 cal | 20g protein | 55g carbs | 16g fat\n\n---\n\n## **SNACK 1** (10:00 AM)\n**Protein Smoothie**\n- 1 scoop plant-based protein powder\n- 1 cup unsweetened almond milk\n- 1 apple\n- 2 tbsp almond butter\n- Handful of spinach\n\n**Nutrition:** 320 cal | 25g protein | 28g carbs | 12g fat\n\n---\n\n## **LUNCH** (1:00 PM)\n**Chickpea & Quinoa Buddha Bowl**\n- 1 cup cooked quinoa\n- 1 cup roasted chickpeas\n- 2 cups mixed greens\n- ½ avocado\n- Tahini dressing (2 tbsp)\n- Cherry tomatoes & cucumber\n\n**Nutrition:** 580 cal | 22g protein | 65g carbs | 18g fat\n\n---\n\n## **SNACK 2** (4:00 PM)\n**Post-Workout Fuel** *(if training)*\n- 1 protein bar (20g protein)\n- 1 orange\n- 1 oz cheese\n\n**Nutrition:** 280 cal | 22g protein | 35g carbs | 8g fat\n\n---\n\n## **DINNER** (7:00 PM)\n**Lentil & Vegetable Stir-Fry**\n- 1.5 cups cooked red lentils\n- 2 cups broccoli & bell peppers\n- 2 tbsp olive oil\n- 1 cup brown rice\n- Garlic & ginger seasoning\n\n**Nutrition:** 520 cal | 28g protein | 68g carbs | 10g fat\n\n---\n\n## **EVENING SNACK** (9:30 PM) *Optional*\n- 150g cottage cheese\n- 25g berries\n- 1 tbsp ground flaxseed\n\n**Nutrition:** 150 cal | 18g protein | 10g carbs | 4g fat\n\n---\n\n## **DAILY TOTALS**\n| Nutrient | Amount |\n|----------|--------|\n| **Calories** | ~2,330 |\n| **Protein** | ~135g (23% of calories) |\n| **Carbohydrates** | ~261g (45% of calories) |\n| **Fat** | ~68g (26% of calories) |\n\n---\n\n## **Tips for Success**\n✅ Distribute protein across all meals (25-30g per meal)  \n✅ Time carbs around workouts  \n✅ Stay hydrated (3-4 liters water daily)  \n✅ Consider B12 supplement (vegetarian athletes)  \n✅ Strength train 4-5x/week for optimal muscle gain  \n✅ Adjust portions based on training intensity",
     "testCase": {
       "prompt_inputs": {
         "height": "160",
         "weight": "52",
-        "goal": "lose weight",
+        "goal": "gain muscle",
         "restrictions": "vegetarian"
       },
       "solution_criteria": [
-        "Meal plan covers all three meals for one day",
-        "All meals and snacks are vegetarian with no animal products",
-        "Adequate protein from non-animal sources (legumes, tofu, nuts, seeds, dairy alternatives)",
-        "Total daily calories create a moderate deficit appropriate for safe weight loss",
-        "Plan is compact and presented in concise format suitable for quick reference"
+        "Meal plan covers exactly 1 day with all meals specified",
+        "All meals and snacks are vegetarian with no meat or fish",
+        "Provides adequate protein from non-meat sources (legumes, dairy, nuts, seeds) to support muscle gain",
+        "Portions are compact and appropriate for a lightweight athlete (gymnast)",
+        "Meal plan is concise and easy to follow"
       ],
       "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
-      "scenario": "Testing with a lightweight athlete (gymnast) who is petite, trying to lose weight while vegetarian, to ensure the plan respects caloric deficits and protein sources without animal products"
+      "scenario": "Testing with a lightweight athlete (gymnast) with vegetarian restrictions and a goal to gain muscle, ensuring the meal plan provides adequate protein from non-meat sources within compact portions"
     },
-    "score": 2,
-    "reasoning": "While the solution demonstrates solid nutritional knowledge and appropriate considerations for the athlete's profile, it fundamentally fails to deliver what was requested: a 1-day meal plan. The task explicitly asks for a meal plan covering all three meals with specific foods and portions, presented compactly. The solution instead provides general nutritional guidance and recommendations without translating this into an actual daily plan with breakfast, lunch, dinner, timing, exact portions, caloric total, and macronutrient breakdown. All three mandatory requirements (daily caloric total, macronutrient breakdown, and meals with exact foods/portions/timing) are absent or incomplete."
+    "score": 9,
+    "reasoning": "The solution comprehensively satisfies all mandatory requirements with detailed meals, exact portions, timing, daily caloric total (2,330), and macronutrient breakdown. It respects the vegetarian restriction throughout and provides strong protein sources suitable for muscle gain (135g protein). The plan is concise, well-organized, and practical. Minor issues include the caloric total slightly undercutting the stated target range and portion sizing that could be more explicitly tailored to a lightweight athlete, but these do not violate the stated criteria. The solution meets both mandatory and secondary criteria effectively."
   },
   {
-    "output": "# Nutrition Plan for Muscle Gain (Gluten-Free, Dairy-Free)\n\n## Calorie & Macro Targets\n- **Daily calories:** ~2,800-3,100 (surplus for muscle gain)\n- **Protein:** 160-190g daily (1.7-2g per kg bodyweight)\n- **Carbs:** 350-400g\n- **Fats:** 80-95g\n\n## Protein Sources\n- Chicken, turkey, lean beef\n- Fish (salmon, cod, mackerel)\n- Eggs\n- Rice protein powder, pea protein powder\n- Legumes (lentils, chickpeas, beans)\n\n## Carbs (Gluten-Free)\n- Rice, potatoes, sweet potatoes\n- Oats (certified gluten-free)\n- Quinoa\n- Corn, buckwheat\n- Fruits and vegetables\n\n## Healthy Fats\n- Olive oil, avocado oil\n- Nuts and seeds (almonds, chia, flax)\n- Avocados\n- Fatty fish\n\n## Sample Daily Layout\n- **Breakfast:** Eggs, rice, berries\n- **Snack:** Apple + almond butter\n- **Lunch:** Grilled chicken, sweet potato, broccoli\n- **Snack:** Rice cakes + dairy-free protein shake\n- **Dinner:** Salmon, rice, vegetables\n- **Evening:** Fruit + nuts\n\n**Note:** Consider consulting a nutritionist for personalized meal plans and supplementation advice.",
+    "output": "# One-Day Gluten-Free, Dairy-Free Meal Plan for Weight Loss\n\n**Athlete Profile:** 178 cm, 82 kg | Goal: Weight Loss\n**Daily Target:** ~2,200-2,400 calories | High protein, moderate carbs, healthy fats\n\n---\n\n## **BREAKFAST** (7:00 AM)\n**Protein-Packed Smoothie Bowl**\n- 1 cup unsweetened almond milk\n- 1 scoop dairy-free protein powder\n- 1 medium banana\n- 1 tbsp almond butter\n- Toppings: gluten-free oats, coconut flakes, berries\n- **Calories: ~420 | Protein: 28g | Carbs: 48g | Fat: 12g**\n\n---\n\n## **MID-MORNING SNACK** (10:00 AM)\n**Apple with Almond Butter**\n- 1 medium apple\n- 1.5 tbsp natural almond butter\n- **Calories: ~240 | Protein: 7g | Carbs: 24g | Fat: 12g**\n\n---\n\n## **LUNCH** (1:00 PM)\n**Grilled Chicken & Sweet Potato Bowl**\n- 180g grilled chicken breast\n- 1 medium roasted sweet potato\n- 2 cups spinach salad\n- 1 tbsp olive oil vinaigrette\n- Steamed broccoli (1.5 cups)\n- **Calories: ~520 | Protein: 48g | Carbs: 52g | Fat: 10g**\n\n---\n\n## **PRE-WORKOUT SNACK** (3:30 PM)\n**Rice Cakes with Honey**\n- 2 gluten-free rice cakes\n- 1 tbsp raw honey\n- Pinch of sea salt\n- **Calories: ~160 | Protein: 1g | Carbs: 38g | Fat: 0g**\n\n---\n\n## **POST-WORKOUT** (5:30 PM)\n**Recovery Smoothie**\n- 1 cup coconut water\n- 1 scoop dairy-free protein powder\n- 1/2 cup blueberries\n- **Calories: ~180 | Protein: 25g | Carbs: 18g | Fat: 1g**\n\n---\n\n## **DINNER** (7:30 PM)\n**Baked Salmon with Roasted Vegetables**\n- 150g wild salmon\n- 2 cups roasted mixed vegetables (zucchini, bell peppers, carrots)\n- 3/4 cup quinoa\n- 1 tsp olive oil for cooking\n- Lemon & herbs\n- **Calories: ~520 | Protein: 38g | Carbs: 45g | Fat: 15g**\n\n---\n\n## **EVENING OPTIONAL** (if needed)\n**Herbal Tea + Coconut Milk**\n- 1 cup herbal tea\n- 1/4 cup unsweetened coconut milk\n- **Calories: ~20 | Protein: 0g | Carbs: 1g | Fat: 2g**\n\n---\n\n## **DAILY TOTALS**\n- **Calories: ~2,460**\n- **Protein: 147g** (24% of calories)\n- **Carbs: 226g** (37% of calories)\n- **Fat: 52g** (19% of calories)\n\n---\n\n## **HYDRATION**\n- 3-4 liters water throughout the day\n- Electrolyte drink during/after workouts\n\n## **NOTES**\n✓ All meals are gluten-free and dairy-free\n✓ High protein supports muscle retention during weight loss\n✓ Moderate carbs fuel athletic performance\n✓ Adjust portions based on actual workload\n✓ Rotate vegetables and protein sources daily for variety",
     "testCase": {
       "prompt_inputs": {
-        "height": "180",
-        "weight": "95",
-        "goal": "gain muscle",
+        "height": "178",
+        "weight": "82",
+        "goal": "lose weight",
         "restrictions": "gluten-free, dairy-free"
       },
       "solution_criteria": [
-        "Meal plan covers all meals for one full day",
+        "Meal plan contains exactly 3 meals (breakfast, lunch, dinner) for one day",
         "All meals are gluten-free and dairy-free",
-        "Daily protein intake meets or exceeds 190g (2g per kg body weight for muscle gain)",
-        "Macronutrient distribution supports muscle gain (approximately 40% protein, 35% carbs, 25% fat)",
-        "All meals are practical and concise, suitable for a busy athlete"
+        "Meals support weight loss with appropriate caloric deficit for the athlete's profile",
+        "Plan is practical and uses commonly available ingredients",
+        "Nutritional balance includes protein, carbohydrates, and healthy fats in each meal",
+        "Total plan fits on one page or concise format"
       ],
       "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
-      "scenario": "Testing with a heavy strength athlete (bodybuilder) focused on muscle gain with multiple restrictions (gluten-free and dairy-free), to validate the meal plan accommodates protein requirements and macro-nutrient balance within complex dietary constraints"
+      "scenario": "Testing with an athlete managing multiple dietary restrictions (gluten-free and dairy-free) aiming to lose weight, verifying the plan remains practical and nutritionally balanced despite the constraints"
     },
-    "score": 3,
-    "reasoning": "While the solution demonstrates strong nutritional knowledge and properly addresses restrictions, it fails to meet all three mandatory requirements. The output lacks (1) specific daily caloric total for the actual meal plan presented, (2) concrete macronutrient breakdown tied to actual meals with portions, and (3) exact foods with portions and timing. The 'Sample Daily Layout' is merely a list of meal categories without nutritional specificity. A meal plan must include quantifiable portions (e.g., '6 oz salmon' not just 'salmon') and actual caloric/macro totals to be actionable. This reads more as nutritional guidance than a complete 1-day meal plan."
+    "score": 7,
+    "reasoning": "The solution violates a secondary criterion by providing more than the required 3 meals (breakfast, lunch, dinner). The task explicitly states 'Meal plan contains exactly 3 meals (breakfast, lunch, dinner)' and this plan includes mid-morning snack, pre-workout snack, post-workout smoothie, and optional evening beverage. However, all mandatory requirements are comprehensively met: caloric total (2,460), macronutrient breakdown (147g protein, 226g carbs, 52g fat), exact portions with timing, all gluten-free/dairy-free, practical ingredients, and nutritional balance. The plan is well-structured and evidence-based for athletic weight loss. The conciseness criterion is marginally impacted by extensive detail but remains reasonably compact."
   }
 ]
