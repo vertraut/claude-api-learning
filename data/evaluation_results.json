@@ -1,0 +1,68 @@
+[
+  {
+    "output": "# Nutrition Plan for Weight Maintenance\n\n## Daily Calorie Target\n**~2,200-2,400 calories/day** (BMR ~1,650 + activity level)\n\n---\n\n## Macronutrient Breakdown\n\n| Macro | Daily Target | % of Calories |\n|-------|--------------|---------------|\n| **Protein** | 130-145g | 25-30% |\n| **Carbs** | 275-325g | 50-55% |\n| **Fat** | 60-80g | 20-25% |\n\n---\n\n## Food Recommendations\n\n**Proteins:**\n- Lean meats (chicken, turkey, beef)\n- Fish (salmon, cod)\n- Eggs, Greek yogurt, cottage cheese\n- Legumes, tofu\n\n**Carbs:**\n- Whole grains (oats, brown rice, quinoa)\n- Fruits (berries, bananas, apples)\n- Vegetables (broccoli, sweet potatoes, leafy greens)\n\n**Healthy Fats:**\n- Olive oil, avocados, nuts\n- Fatty fish, seeds\n\n---\n\n## Tips\n- Eat consistent portions across meals\n- Monitor weight weekly (slight fluctuations are normal)\n- Stay hydrated (2-3L water/day)\n- Adjust calories ±200 if weight drifts up/down\n\nWould you like help with meal timing or specific meal ideas?",
+    "testCase": {
+      "prompt_inputs": {
+        "height": "180",
+        "weight": "72",
+        "goal": "maintain weight",
+        "restrictions": "none"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals (breakfast, lunch, dinner) plus snacks",
+        "Total daily calories align with endurance athlete needs (approximately 3000-3500 kcal for 72kg marathon runner)",
+        "Carbohydrate content is 55-65% of total calories to support distance training",
+        "Meals are compact and concise, presented as a single day plan",
+        "Includes specific food items with approximate portion sizes or quantities"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with an endurance athlete (marathon runner) with high caloric needs, aiming to maintain weight, with no dietary restrictions to verify the meal plan provides adequate energy and carbohydrates for distance training"
+    },
+    "score": 3,
+    "reasoning": "While the solution demonstrates nutritional knowledge with organized macro information and food recommendations, it fundamentally fails to meet the core requirement of a 1-day meal plan. It provides only food categories rather than actual meals with specific foods, quantities, and timing. More critically, it violates the mandatory requirement of providing 'meals with exact foods, portions, and timing.' The caloric target is also inappropriate for an endurance athlete, and the macronutrient percentages don't align with criteria requirements. The solution reads as general nutrition guidance rather than a concrete daily meal plan."
+  },
+  {
+    "output": "# Nutrition Plan for Weight Loss (Vegetarian)\n\n## Overview\nWith a BMI of ~20.3, you're already in a healthy range. **Consider whether weight loss is necessary** – you might benefit more from body recomposition (building muscle) instead.\n\n## If Proceeding with Weight Loss:\n\n### Daily Calorie Target\n- Estimated: **1,600-1,800 calories** (modest deficit)\n- Adjust based on activity level and results\n\n### Protein Priority (Important for vegetarians!)\n- **50-65g daily** to preserve muscle\n- Sources: Greek yogurt, lentils, beans, tofu, tempeh, nuts, seeds\n\n### Recommended Foods\n\n**Proteins:**\n- Legumes (lentils, chickpeas, black beans)\n- Tofu & tempeh\n- Greek yogurt & cottage cheese\n- Nuts & seeds\n\n**Vegetables:** All types (unlimited, non-starchy)\n\n**Whole Grains:** Oats, quinoa, brown rice (measured portions)\n\n**Healthy Fats:** Olive oil, avocado, nuts (small amounts)\n\n### What to Limit\n- Processed vegetarian foods\n- Added sugars & refined carbs\n- Excessive oil/butter\n- Calorie-dense snacks\n\n## Better Alternative\nConsider consulting a **nutritionist** about whether muscle gain + body toning might serve your goals better than weight loss.",
+    "testCase": {
+      "prompt_inputs": {
+        "height": "160",
+        "weight": "52",
+        "goal": "lose weight",
+        "restrictions": "vegetarian"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals for one day",
+        "All meals and snacks are vegetarian with no animal products",
+        "Adequate protein from non-animal sources (legumes, tofu, nuts, seeds, dairy alternatives)",
+        "Total daily calories create a moderate deficit appropriate for safe weight loss",
+        "Plan is compact and presented in concise format suitable for quick reference"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a lightweight athlete (gymnast) who is petite, trying to lose weight while vegetarian, to ensure the plan respects caloric deficits and protein sources without animal products"
+    },
+    "score": 2,
+    "reasoning": "While the solution demonstrates solid nutritional knowledge and appropriate considerations for the athlete's profile, it fundamentally fails to deliver what was requested: a 1-day meal plan. The task explicitly asks for a meal plan covering all three meals with specific foods and portions, presented compactly. The solution instead provides general nutritional guidance and recommendations without translating this into an actual daily plan with breakfast, lunch, dinner, timing, exact portions, caloric total, and macronutrient breakdown. All three mandatory requirements (daily caloric total, macronutrient breakdown, and meals with exact foods/portions/timing) are absent or incomplete."
+  },
+  {
+    "output": "# Nutrition Plan for Muscle Gain (Gluten-Free, Dairy-Free)\n\n## Calorie & Macro Targets\n- **Daily calories:** ~2,800-3,100 (surplus for muscle gain)\n- **Protein:** 160-190g daily (1.7-2g per kg bodyweight)\n- **Carbs:** 350-400g\n- **Fats:** 80-95g\n\n## Protein Sources\n- Chicken, turkey, lean beef\n- Fish (salmon, cod, mackerel)\n- Eggs\n- Rice protein powder, pea protein powder\n- Legumes (lentils, chickpeas, beans)\n\n## Carbs (Gluten-Free)\n- Rice, potatoes, sweet potatoes\n- Oats (certified gluten-free)\n- Quinoa\n- Corn, buckwheat\n- Fruits and vegetables\n\n## Healthy Fats\n- Olive oil, avocado oil\n- Nuts and seeds (almonds, chia, flax)\n- Avocados\n- Fatty fish\n\n## Sample Daily Layout\n- **Breakfast:** Eggs, rice, berries\n- **Snack:** Apple + almond butter\n- **Lunch:** Grilled chicken, sweet potato, broccoli\n- **Snack:** Rice cakes + dairy-free protein shake\n- **Dinner:** Salmon, rice, vegetables\n- **Evening:** Fruit + nuts\n\n**Note:** Consider consulting a nutritionist for personalized meal plans and supplementation advice.",
+    "testCase": {
+      "prompt_inputs": {
+        "height": "180",
+        "weight": "95",
+        "goal": "gain muscle",
+        "restrictions": "gluten-free, dairy-free"
+      },
+      "solution_criteria": [
+        "Meal plan covers all meals for one full day",
+        "All meals are gluten-free and dairy-free",
+        "Daily protein intake meets or exceeds 190g (2g per kg body weight for muscle gain)",
+        "Macronutrient distribution supports muscle gain (approximately 40% protein, 35% carbs, 25% fat)",
+        "All meals are practical and concise, suitable for a busy athlete"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a heavy strength athlete (bodybuilder) focused on muscle gain with multiple restrictions (gluten-free and dairy-free), to validate the meal plan accommodates protein requirements and macro-nutrient balance within complex dietary constraints"
+    },
+    "score": 3,
+    "reasoning": "While the solution demonstrates strong nutritional knowledge and properly addresses restrictions, it fails to meet all three mandatory requirements. The output lacks (1) specific daily caloric total for the actual meal plan presented, (2) concrete macronutrient breakdown tied to actual meals with portions, and (3) exact foods with portions and timing. The 'Sample Daily Layout' is merely a list of meal categories without nutritional specificity. A meal plan must include quantifiable portions (e.g., '6 oz salmon' not just 'salmon') and actual caloric/macro totals to be actionable. This reads more as nutritional guidance than a complete 1-day meal plan."
+  }
+]

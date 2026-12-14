@@ -1,60 +1,39 @@
-import evaluator from "./evaluator";
+import { readFile } from "node:fs/promises";
 import { runSinglePrompt, stripCodeFence } from "../utils/anthropic";
+import { TestCase } from "./types";
+import evaluator from "./evaluator";
 
-type TestCase = {
-  height: number;
-  weight: number;
-  goal: string;
-  restrictions: string;
-};
+const DATASET_PATH = "data/one_day_meal_plan_dataset.json";
 
-const taskDescription = `
-Write a compact, concise 1 day meal plan for a single athlete
-`;
-
-const promptInputSpec = {
-  height: "Height of the athlete in centimeters",
-  weight: "Weight of the athlete in kilograms",
-  goal: "The athlete's goal, e.g., 'lose weight', 'gain muscle', 'maintain weight'",
-  restrictions:
-    "Any dietary restrictions or preferences, e.g., 'vegetarian', 'gluten-free', 'no dairy'",
-};
-
-evaluator.generateDataset({
-  taskDescription,
-  promptInputsSpec: promptInputSpec,
-  numCases: 3,
-  path: "data/one_day_meal_plan_dataset3.json",
-});
-
-// await generateDataset(prompt);
-
+// Промпт, який оцінюємо (навмисно слабкий)
 const runPrompt = async (testCase: TestCase) => {
   const prompt = `
-   What should this person eat?
+    What should this person eat?
 
-   - Height: ${testCase.height}
-   - Weight: ${testCase.weight}
-   - Goal: ${testCase.goal}
-   - Dietary restrictions: ${testCase.restrictions}
+    - Height: ${testCase.prompt_inputs.height}
+    - Weight: ${testCase.prompt_inputs.weight}
+    - Goal: ${testCase.prompt_inputs.goal}
+    - Dietary restrictions: ${testCase.prompt_inputs.restrictions}
   `;
 
-  const promtResult = await runSinglePrompt(prompt);
-
-  return stripCodeFence(promtResult);
+  const result = await runSinglePrompt(prompt);
+  return stripCodeFence(result);
 };
 
-// const runEval = async (dataset: TestCase[]) => {
-//   const results = [];
-//   let totalScore = 0;
+const main = async () => {
+  const dataset: TestCase[] = JSON.parse(await readFile(DATASET_PATH, "utf8"));
 
-//   for (const testCase of dataset) {
-//     const testCaseResult = await runTestCase(testCase);
-//     console.log("---Test Case Result--- ", testCaseResult);
-//     totalScore += testCaseResult.score;
-//     results.push(testCaseResult);
-//   }
-//   const averageScore = totalScore / dataset.length;
-//   console.log("---Average Score--- ", averageScore);
-//   return results;
-// };
+  await evaluator.runEvaluation({
+    runPromptFunction: runPrompt,
+    dataset,
+    extraCriteria: `
+      The output should include:
+      - Daily caloric total
+      - Macronutrient breakdown
+      - Meals with exact foods, portions, and timing
+    `,
+    jsonOutputFile: "data/evaluation_results.json",
+  });
+};
+
+main().catch(console.error);
