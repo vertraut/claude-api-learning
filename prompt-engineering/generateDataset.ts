@@ -13,7 +13,7 @@ const main = async () => {
     taskDescription:
       "Write a compact, concise 1 day meal plan for a single athlete",
     promptInputsSpec: promptInputSpec,
-    numCases: 3,
+    numCases: 7,
     path: "data/one_day_meal_plan_dataset.json",
   });
 };
