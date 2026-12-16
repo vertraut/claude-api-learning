@@ -1,0 +1,128 @@
+[
+  {
+    "output": "[\"cognitive biases\", \"decision-making\", \"anchoring effects\", \"confirmation bias\", \"availability heuristic\", \"cognitive reflection\", \"demographic variables\", \"experimental design\"]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "This study examined cognitive biases in decision-making among 240 undergraduate participants (M age = 20.3 years, 58% female) using a between-subjects experimental design. We measured anchoring effects, confirmation bias, and availability heuristic through computerized tasks while recording reaction times and accuracy rates. Participants completed demographic questionnaires assessing socioeconomic status, prior exposure to statistics, and cognitive reflection test scores. Data were analyzed using multivariate ANOVA with Bonferroni corrections, followed by linear regression models to examine interactions between demographic variables and bias magnitude. Results revealed significant main effects for cognitive reflection (p < .001) but no significant gender differences in anchoring susceptibility. Post-hoc power analysis indicated adequate statistical power (1-β = .92) for detecting medium effect sizes."
+      },
+      "solution_criteria": [
+        "Includes a topic that refers to types of cognitive biases examined in the study",
+        "Includes a topic that refers to research design or experimental methodology",
+        "Includes a topic that refers to participant characteristics or demographic variables",
+        "Output is formatted as a valid JSON array of strings with no additional text"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with an empirical psychology study examining cognitive biases, participant demographics, and statistical analysis methods"
+    },
+    "score": 8,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings with no extra text. It satisfies all three secondary criteria by including cognitive biases (anchoring effects, confirmation bias, availability heuristic), experimental design, and demographic variables. However, the inclusion of 'reaction times' and 'accuracy rates' as separate topics represents a minor deficiency, as these are measurement variables rather than conceptual topics. Despite this minor issue, the solution captures the essential topics and maintains proper formatting."
+  },
+  {
+    "output": "[\"quantum entanglement\", \"classical physics\", \"wave-particle duality\", \"measurement problem\", \"wave function collapse\", \"superposition\", \"quantum mechanics interpretation\", \"locality\", \"determinism\"]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Quantum entanglement represents a fundamental departure from classical physics, wherein two or more particles become correlated such that the quantum state of one particle cannot be described independently of the others, even when separated by arbitrary distances. This phenomenon intersects critically with wave-particle duality, the principle that all matter exhibits both wave-like and particle-like properties depending on the experimental context. The measurement problem emerges as central to interpreting quantum mechanics: the act of measurement fundamentally alters the system being measured, collapsing the wave function from a superposition of states into a definite eigenstate. These three pillars—entanglement, wave-particle duality, and measurement theory—constitute the foundation upon which modern quantum interpretations rest, challenging our intuitions about locality, determinism, and the nature of physical reality itself."
+      },
+      "solution_criteria": [
+        "Output is a valid JSON array of strings with no text before or after it",
+        "Includes a topic that refers to quantum entanglement and particle correlation",
+        "Includes a topic that refers to wave-particle duality or dual nature of matter",
+        "Includes a topic that refers to measurement, wave function collapse, or the measurement problem"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a theoretical physics passage discussing quantum entanglement, wave-particle duality, and measurement theory"
+    },
+    "score": 8,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings containing only topics without commentary, and it includes representations of all three required criteria (quantum entanglement/particle correlation, wave-particle duality, and measurement problem/wave function collapse). The selection is generally strong and captures the essential concepts. However, there is minor redundancy between 'measurement problem' and 'wave function collapse,' and the inclusion of 'classical physics' as a topic is questionable since it serves only as contextual contrast. These are secondary deficiencies that do not violate mandatory requirements but slightly reduce overall quality."
+  },
+  {
+    "output": "[\"postcolonial literature\", \"narrative structure\", \"colonized subjectivity\", \"Orientalism\", \"Western representation of non-Western cultures\", \"fragmentation\", \"non-linear storytelling\", \"colonial epistemologies\", \"counter-narratives\"]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Postcolonial literary scholarship has increasingly interrogated the relationship between narrative structure and the representation of colonized subjectivity. Edward Said's concept of Orientalism fundamentally challenged how Western authors construct and interpret non-Western cultures through narrative techniques that reinforce imperial hierarchies. Contemporary theorists examine how postcolonial authors employ fragmentation, non-linear storytelling, and unreliable narration to resist colonial epistemologies and reclaim narrative authority. The question of authorial intention versus reader interpretation remains contested, particularly when analyzing texts that deliberately subvert conventional narrative conventions to articulate resistant counter-narratives against hegemonic colonial discourse."
+      },
+      "solution_criteria": [
+        "Output is a valid JSON array of strings with no additional text before or after",
+        "Includes between 5 and 10 topics extracted from the passage",
+        "Includes a topic that refers to narrative structure or narrative techniques",
+        "Includes a topic that refers to postcolonial theory or postcolonialism"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a humanities literature review analyzing postcolonial theory, narrative techniques, and author interpretation"
+    },
+    "score": 8,
+    "reasoning": "The solution meets all mandatory requirements: it is valid JSON containing only topic strings with no commentary. It satisfies all secondary criteria by including 9 topics (within range), covering postcolonial theory and narrative structure/techniques. However, there is some topical overlap that could be more refined. The solution prioritizes breadth over precision, selecting related but distinct concepts rather than consolidating them. While this doesn't violate the stated criteria, it represents a minor inefficiency in topic selection. The omission of 'unreliable narration' is a notable gap, though not penalized by the stated criteria since solutions needn't be exhaustive."
+  },
+  {
+    "output": "[\"protein extraction\", \"mechanical disruption\", \"buffer-assisted solubilization\", \"size-exclusion chromatography\", \"ion-exchange chromatography\", \"UV-visible spectroscopy\", \"mass spectrometry\", \"post-translational modifications\", \"gel electrophoresis\"]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Protein extraction was performed using mechanical disruption followed by buffer-assisted solubilization at 4°C. The resulting crude extract was subjected to size-exclusion chromatography on a Sephadex G-75 column to achieve initial purification and buffer exchange into 50 mM Tris-HCl. Subsequent ion-exchange chromatography using a Resource Q anion-exchanger provided further fractionation based on charge properties. Purified protein fractions were analyzed using UV-visible spectroscopy at 280 nm to quantify protein concentration by absorbance measurements. Mass spectrometry analysis confirmed molecular weight and identified post-translational modifications. Finally, sodium dodecyl sulfate polyacrylamide gel electrophoresis was employed to validate protein homogeneity and purity across all purification steps."
+      },
+      "solution_criteria": [
+        "Output is a valid JSON array of strings with no additional text before or after",
+        "Includes between 5 and 10 topics",
+        "Includes a topic that refers to protein extraction methods",
+        "Includes topics that refer to both chromatography techniques and spectroscopy-based analysis methods mentioned in the passage"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a biomedical methods paper describing protein extraction, chromatography, spectroscopy, and validation procedures"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements: it is valid JSON containing only strings with no commentary, represents topics from the passage, and contains no duplicates or variables. It satisfies all secondary criteria by including protein extraction methods ('protein extraction', 'mechanical disruption', 'buffer-assisted solubilization'), both chromatography techniques ('size-exclusion chromatography', 'ion-exchange chromatography'), and spectroscopy-based methods ('UV-visible spectroscopy', 'mass spectrometry'). The minor weaknesses are: (1) 'post-translational modifications' is a descriptive outcome rather than a methodology topic, and (2) 'gel electrophoresis' is a simplified version when the specific technique 'SDS-PAGE' is explicitly stated. However, these do not violate the criteria—the solution appropriately selects important topics and the imprecisions are minor."
+  },
+  {
+    "output": "[\"price elasticity\", \"consumer behavior\", \"competitive markets\", \"econometric regression\", \"price changes\", \"demand functions\", \"luxury goods\", \"pricing strategies\", \"market equilibrium\"]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "This study examines the relationship between price elasticity and consumer behavior in competitive markets using econometric regression modeling. We analyze how consumers respond to price changes across different product categories and income levels, employing ordinary least squares regression to estimate demand functions. The empirical results reveal significant variations in price elasticity coefficients, with luxury goods displaying higher elasticity than necessities. Our findings contribute to understanding market equilibrium dynamics and inform pricing strategies for firms operating in environments where consumer sensitivity to price fluctuations directly impacts market clearing conditions and overall economic welfare."
+      },
+      "solution_criteria": [
+        "Output is a valid JSON array of strings with no additional text before or after",
+        "Includes a topic that refers to price elasticity",
+        "Includes a topic that refers to consumer behavior or demand",
+        "Includes between 5 and 10 topics extracted from the passage"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with an economics research abstract covering market equilibrium, price elasticity, consumer behavior, and regression modeling"
+    },
+    "score": 8,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings containing topics from the passage with no additional commentary. It satisfies both explicit secondary criteria by including 'price elasticity' and 'consumer behavior,' and falls within the 5-10 topic range with 9 entries. However, there is a minor weakness in including 'price changes' as a topic—this represents a variable or phenomenon being measured rather than a scholarly concept or framework. The remaining topics are well-selected conceptual areas from the article. Despite this small deficiency, the solution substantially meets the stated requirements."
+  },
+  {
+    "output": "[\"forest management\", \"carbon sequestration\", \"ecosystem resilience\", \"tropical rainforests\", \"deforestation\", \"reforestation\", \"biodiversity preservation\", \"climate change\", \"policy frameworks\"]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Recent studies demonstrate that enhanced forest management practices significantly improve carbon sequestration rates while maintaining ecosystem resilience in the face of climate change. Tropical rainforests, which contain approximately 50% of global terrestrial species, face unprecedented pressure from deforestation and warming temperatures. Carbon sequestration through reforestation initiatives shows promise in offsetting anthropogenic emissions, though policy frameworks must balance conservation goals with economic development needs. Ecosystem resilience—the capacity of natural systems to recover from disturbances—depends critically on biodiversity preservation and habitat connectivity. Climate change impacts including altered precipitation patterns and increased heat stress directly threaten both carbon storage potential and species survival rates. Integrated policy approaches combining international climate agreements, national environmental regulations, and local community engagement appear essential for achieving sustainable outcomes in vulnerable regions."
+      },
+      "solution_criteria": [
+        "Output is a valid JSON array of strings with no additional text before or after",
+        "Includes between 5 and 10 topics extracted from the passage",
+        "Includes a topic referring to carbon sequestration or carbon storage",
+        "Includes a topic referring to ecosystem resilience, biodiversity, or habitat connectivity"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with an environmental science passage addressing climate change, carbon sequestration, ecosystem resilience, and policy implications"
+    },
+    "score": 10,
+    "reasoning": "The solution fully satisfies all mandatory requirements: it is a valid JSON array of strings with only topic names (no commentary), contains no additional text, and meets all three secondary criteria (carbon sequestration, ecosystem resilience, and biodiversity preservation are all represented). The 9 topics selected are within the required 5-10 range and represent the most prominent themes in the passage. While some secondary topics mentioned in the text are omitted, the scoring guidelines explicitly state not to penalize omissions when the criteria are met and the range is satisfied. The solution demonstrates sound topic extraction judgment by prioritizing the most central concepts."
+  },
+  {
+    "output": "[\"finite element analysis\", \"composite materials\", \"stress distributions\", \"computational simulation\", \"aerospace applications\", \"material property characterization\", \"structural design\", \"mesh refinement\", \"parallel processing\"]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "This study investigates the application of finite element analysis to predict stress distributions in composite materials under complex loading conditions. The research integrates computational simulation techniques with experimental validation to optimize structural design for aerospace applications. Advanced meshing strategies and material property characterization were employed to improve numerical accuracy. The methodology demonstrates how finite element modeling can reduce physical prototyping requirements while enhancing structural performance through iterative design refinement. Computational efficiency was achieved by implementing parallel processing algorithms and adaptive mesh refinement techniques. Results indicate that this integrated approach to materials science and structural analysis significantly improves the reliability of engineering predictions."
+      },
+      "solution_criteria": [
+        "Output is a valid JSON array of strings with no additional text before or after",
+        "Includes between 5 and 10 topics extracted from the passage",
+        "Includes a topic that refers to finite element analysis or finite element modeling",
+        "Includes a topic that refers to computational methods or simulation techniques"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with an engineering technical paper explaining finite element analysis, materials science, structural design, and computational simulation"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings with only topics (no commentary), contains 9 topics within the 5-10 range, and includes representations of both finite element analysis and computational simulation methods. All secondary criteria are satisfied. While the selection omits some important conceptual topics from the passage, the instructions explicitly state not to penalize omissions as long as the criteria are met. The topics selected are generally appropriate and representative of the passage's main themes. Minor redundancy exists between related meshing concepts, but this does not constitute a violation."
+  }
+]

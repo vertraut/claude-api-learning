@@ -1,0 +1,128 @@
+[
+  {
+    "output": "# Topics in This Text\n\n1. **Behavioral Economics** - The main framework, challenging traditional rational actor models\n\n2. **Psychology in Economics** - Psychological insights incorporated into economic modeling\n\n3. **Consumer Behavior** - Spending patterns across different socioeconomic groups\n\n4. **Loss Aversion** - A specific psychological construct affecting purchasing decisions\n\n5. **Socioeconomic Stratification** - Analysis across different income/social levels\n\n6. **Social Capital** - How social resources influence economic behavior\n\n7. **Peer Influence Networks** - The role of social connections in market decisions\n\n8. **Sociology** - Group dynamics and institutional contexts in economic behavior\n\n9. **Risk Preferences** - Individual attitudes toward financial risk\n\n10. **Market Participation** - Engagement in economic/financial markets\n\n11. **Interdisciplinary Research** - Integration of multiple fields (psychology, economics, sociology)\n\n**Core Argument:** Economic decision-making requires understanding psychological factors, economic incentives, *and* social/institutional contexts together—not just traditional economic rationality assumptions.",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Recent interdisciplinary research demonstrates how behavioral economics challenges traditional rational actor assumptions by incorporating psychological insights into economic modeling. A longitudinal study examined consumer spending patterns across socioeconomic strata, revealing that loss aversion—a key psychological construct—significantly influences purchasing decisions independent of income level. Simultaneously, sociological analysis of these cohorts identified how social capital and peer influence networks mediate the relationship between individual risk preferences and market participation, suggesting that economic behavior cannot be fully explained without understanding group dynamics and institutional contexts. These findings underscore the necessity of integrating psychological mechanisms, economic incentive structures, and sociological frameworks to develop comprehensive models of human financial decision-making."
+      },
+      "solution_criteria": [
+        "Extracts topics from at least three distinct academic disciplines (psychology, economics, and sociology)",
+        "Returns output as a JSON array of strings",
+        "Captures major concepts including behavioral economics, psychological constructs, consumer behavior, socioeconomic analysis, and social dynamics",
+        "Avoids including non-topical words or phrases that are merely connective language"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with interdisciplinary content mixing multiple academic fields (psychology, economics, and sociology) to verify accurate topic extraction across domains"
+    },
+    "score": 2,
+    "reasoning": "While the solution demonstrates excellent topic identification and meets the secondary criteria for comprehensiveness and disciplinary coverage, it fundamentally violates all three mandatory requirements: (1) it is not formatted as a JSON array, (2) topics include descriptive commentary rather than standalone strings, and (3) the response includes extraneous content beyond the array. The correct format should be a simple JSON array like [\"Behavioral Economics\", \"Loss Aversion\", ...] with nothing else."
+  },
+  {
+    "output": "# Topics Covered\n\n## Primary Topics:\n1. **Photocatalysis** - Specifically photocatalytic degradation of organic pollutants\n2. **Titanium Dioxide (TiO₂) Nanoparticles** - The catalyst material\n3. **UV Irradiation** - Light activation mechanism\n\n## Fundamental Physical/Chemical Processes:\n4. **Band Gap Energy** - Electronic structure and photoexcitation threshold (3.2 eV)\n5. **Electron-Hole Pair Generation** - Charge carrier creation\n6. **Redox Reactions** - Chemical transformations driven by charge carriers\n7. **Charge Carrier Recombination** - Loss mechanism affecting efficiency\n\n## Material Properties & Characterization:\n8. **Crystal Phase Composition** - Anatase vs. rutile polymorphs\n9. **Doping** - Effect of dopants on recombination rates\n10. **Surface Hydroxyl Groups** - Active catalytic sites\n11. **Lattice Defects** - Structural active sites\n\n## Adsorption & Kinetics:\n12. **Contaminant Adsorption** - Pollutant binding to surface\n13. **Pseudo-First-Order Kinetics** - Rate equation model\n14. **Langmuir-Hinshelwood Isotherm** - Adsorption behavior model\n\n**In summary:** This text covers semiconductor photocatalysis, materials science, surface chemistry, and chemical kinetics.",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "The photocatalytic degradation of organic pollutants via titanium dioxide nanoparticles involves excitation of electrons from the valence band to the conduction band upon UV irradiation, generating electron-hole pairs that subsequently participate in redox reactions. The band gap energy of TiO2 (3.2 eV) determines the wavelength threshold for photoexcitation, while the charge carrier recombination rate is significantly influenced by dopant concentrations and crystal phase composition—namely, the relative proportions of anatase and rutile polymorphs. Surface hydroxyl group density and lattice defects act as active sites for the adsorption of contaminants, with kinetic parameters following pseudo-first-order rate equations under conditions of Langmuir-Hinshelwood isotherm behavior."
+      },
+      "solution_criteria": [
+        "Extracts all distinct domain-specific technical terms as separate topics (e.g., 'photocatalytic degradation', 'electron-hole pairs', 'band gap energy', 'charge carrier recombination', 'anatase', 'rutile', 'Langmuir-Hinshelwood isotherm')",
+        "Returns output as a JSON array of strings",
+        "Includes physics/chemistry terminology and compound concepts that represent unique topics within the passage"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with highly technical jargon-dense passage from physics or chemistry to ensure domain-specific terminology is properly identified as distinct topics"
+    },
+    "score": 2,
+    "reasoning": "The solution identifies appropriate topics and demonstrates strong understanding of the subject matter. However, it completely fails the mandatory requirements by not providing output as a JSON array of strings with nothing else. The solution instead provides a formatted markdown document with categorized topics, explanatory headers, and a summary paragraph. This is a clear violation of the explicit instruction that 'Response should contain the JSON array and nothing else.' Despite the quality of topic extraction, non-compliance with format requirements results in automatic failure per the mandatory criteria."
+  },
+  {
+    "output": "# Topics in the Text\n\n1. **Organizational Structure/Hierarchy** - The impact of flat vs. hierarchical structures on operations\n\n2. **Crisis Management** - How organizations respond to emergencies\n\n3. **Information Flow & Communication** - Channels, protocols, and speed of information sharing\n\n4. **Decision-Making Authority** - Accountability and leadership concerns in crisis situations\n\n5. **Organizational Culture** - Trust, psychological safety, and their effects on performance\n\n6. **Bureaucracy & Process** - Formal protocols and their paradoxical effects on responsiveness\n\n7. **Team Dynamics** - How team cohesion influences crisis response\n\n8. **Operational Effectiveness** - Performance metrics under high-pressure conditions\n\nThe core tension explored is between **efficiency** (flat structures respond faster) and **control** (hierarchies maintain accountability), with organizational culture and trust emerging as mediating factors.",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "The study examined how organizational hierarchies influence information flow during crisis management. Teams with flatter structures responded 40% faster to emergencies, though senior management expressed concerns about accountability and decision-making authority. When communication channels were formalized through established protocols, response times increased paradoxically, suggesting that rigid bureaucratic processes may inhibit adaptive behavior. The research participants noted that trust among team members and psychological safety were correlated with willingness to escalate concerns through proper channels, implying that organizational culture fundamentally shapes operational effectiveness during high-pressure situations."
+      },
+      "solution_criteria": [
+        "Extracts all explicitly mentioned topics (organizational hierarchies, information flow, crisis management, team structure, communication channels, decision-making, protocols, accountability)",
+        "Identifies implicit topics requiring inference such as organizational culture, psychological safety, trust, adaptive behavior, and operational effectiveness",
+        "Returns output as a JSON array of strings",
+        "Contains at least 10 distinct topics combining both explicit and inferred concepts"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a passage containing implicit topics that require inference rather than direct mention to evaluate if the prompt extracts both explicit and implicit concepts"
+    },
+    "score": 2,
+    "reasoning": "The solution demonstrates excellent analytical thinking and successfully identifies all required topics (both explicit and implicit). However, it fundamentally violates all three mandatory requirements: (1) it is not a JSON array of strings, (2) many entries contain extra commentary beyond just the topic name (e.g., 'The impact of flat vs. hierarchical structures on operations'), and (3) the response includes interpretive analysis instead of containing only the JSON array. These are not minor formatting issues but core structural violations that make the output unsuitable for the specified task."
+  },
+  {
+    "output": "# Topics in This Passage\n\n1. **Renaissance Humanism** - The core movement and its intellectual focus\n\n2. **Art Patronage** - The Medici family's role in supporting artists and scholars\n\n3. **Classical Texts** - Rediscovery and study of ancient writings (studia humanitatis)\n\n4. **Art History/Techniques** - Innovations in perspective and anatomical study\n\n5. **Historical Events** - Fall of Constantinople (1453) and its consequences\n\n6. **Migration of Scholars** - Greek scholars moving westward with manuscripts\n\n7. **The Protestant Reformation** - Theological challenges emerging from this period\n\n8. **The Scientific Revolution** - Methodological innovations in science\n\n9. **Institutional History** - Universities, monasteries, and princely courts as centers of learning\n\n10. **Intellectual History** - How different knowledge systems and movements developed across European institutions\n\nThe passage essentially traces how Renaissance patronage, classical learning, and institutional structures created the intellectual foundation for major early modern movements.",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "The Renaissance humanist movement fundamentally reshaped European intellectual life through the patronage of figures like the Medici family and the rediscovery of classical texts. Lorenzo de' Medici's support for scholars and artists in Florence catalyzed innovations in perspective and anatomical study, while simultaneously, the fall of Constantinople in 1453 prompted Greek scholars to migrate westward, bringing manuscripts that would inform the studia humanitatis. This convergence of patronage systems, textual transmission, and artistic experimentation created the conditions for both the Protestant Reformation's theological challenges and the Scientific Revolution's methodological innovations, though these movements operated through distinct institutional channels—the university, the monastery, and the princely court."
+      },
+      "solution_criteria": [
+        "Extracted topics must include key historical figures and movements mentioned (Renaissance, Medici, Lorenzo de' Medici, Greek scholars, Protestant Reformation, Scientific Revolution)",
+        "Extracted topics must include major historical events and places (fall of Constantinople, Florence)",
+        "Extracted topics must include intellectual and cultural concepts discussed (humanism, patronage, classical texts, perspective, anatomy, theology, methodology)",
+        "Output must be formatted as a JSON array of strings",
+        "No topics should be invented that do not appear in the passage"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a humanities passage discussing historical events and figures to assess topic extraction from narrative-heavy, non-quantitative scholarly writing"
+    },
+    "score": 2,
+    "reasoning": "The solution identifies appropriate and relevant topics that align well with the secondary criteria. However, it fundamentally violates the mandatory requirements by: (1) not presenting topics as a JSON array of strings, and (2) including extensive commentary, markdown formatting, and explanatory text when the specification explicitly requires 'the JSON array and nothing else.' The correct format should be simply: [\"topic1\", \"topic2\", ...]. Despite strong content quality, these formatting violations are automatic failures per the mandatory requirements."
+  },
+  {
+    "output": "# Topics in This Text\n\n1. **Machine Learning & Artificial Intelligence** - Core focus on AI/ML fundamentals and applications\n\n2. **Deep Learning & Neural Networks** - Specific emphasis on deep learning models and network architectures\n\n3. **Data Analysis & Pattern Recognition** - How AI systems identify patterns in data\n\n4. **Large Dataset Processing** - Handling and analysis of big data\n\n5. **Computational Challenges** - Technical limitations in scaling neural networks\n\n6. **Hybrid Data Science Approaches** - Combining AI/ML with traditional statistical methods\n\n7. **Computer Vision** - AI applications in image/visual analysis\n\n8. **Natural Language Processing (NLP)** - AI applications in language tasks\n\n9. **Predictive Modeling** - Using deep learning for forecasting and predictions\n\n10. **Deep Learning Frameworks** - Tools and platforms for implementing these systems\n\n**Main Theme:** The text broadly covers how modern AI and machine learning are transforming data analysis across multiple domains (vision, language, prediction) while also discussing technical challenges and integration with classical statistical methods.",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Machine learning and artificial intelligence have revolutionized data analysis, with deep learning models and neural networks enabling unprecedented pattern recognition capabilities. These AI systems and machine learning algorithms excel at processing large datasets, though computational challenges persist in scaling neural network architectures. The intersection of artificial intelligence techniques with traditional statistical methods has created hybrid approaches to data science, where machine learning models augment classical analysis. Furthermore, AI-driven solutions and intelligent algorithms continue to advance computer vision tasks, natural language processing applications, and predictive modeling using deep learning frameworks."
+      },
+      "solution_criteria": [
+        "Extracted topics are returned as a JSON array of strings",
+        "Redundant or highly overlapping topics (e.g., 'machine learning' vs 'machine learning algorithms', 'artificial intelligence' vs 'AI') are consolidated or deduplicated appropriately",
+        "Semantic duplicates (e.g., 'neural networks' and 'deep learning') are handled consistently without excessive repetition",
+        "Core distinct topics are captured (e.g., machine learning, artificial intelligence, data analysis, neural networks, computational challenges, computer vision, natural language processing)"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a passage containing redundant or overlapping concepts to verify the prompt handles duplicate topics and semantic similarity appropriately"
+    },
+    "score": 3,
+    "reasoning": "The solution identifies appropriate and well-consolidated topics that meet the secondary criteria for deduplication and coverage. However, it fundamentally violates all three mandatory requirements: (1) the output is not in JSON array format, (2) each topic contains extra commentary/descriptions beyond the topic name itself, and (3) the response includes substantial additional content (markdown headers, explanations, and a thematic summary) rather than containing only the JSON array. The correct format should be a simple JSON array like: [\"Machine Learning\", \"Artificial Intelligence\", \"Deep Learning\", \"Neural Networks\", ...]. This is an automatic failure regardless of content quality."
+  },
+  {
+    "output": "# Topics in this text:\n\n1. **Machine Learning** - General advances and improvements in the field\n2. **Natural Language Processing (NLP)** - Specifically improved capabilities in this area\n3. **Transformer Architectures** - A particular type of neural network model\n4. **Text Classification** - A specific NLP task where transformers are being applied\n5. **Comparative Performance Analysis** - How new methods compare to previous approaches\n\nThe passage essentially discusses how recent ML progress has enhanced NLP, with transformers proving particularly effective for classifying text.",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Recent advances in machine learning have improved natural language processing capabilities. The application of transformer architectures to text classification tasks has demonstrated superior performance compared to previous methods."
+      },
+      "solution_criteria": [
+        "Extracted topics must include machine learning, natural language processing, and transformer architectures",
+        "No topics should be hallucinated or inferred beyond what is explicitly stated in the passage",
+        "Output must be a valid JSON array of strings"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a brief, minimalist passage (2-3 sentences) to ensure the prompt can extract meaningful topics even from very limited content without hallucinating"
+    },
+    "score": 2,
+    "reasoning": "The solution demonstrates strong topic identification and understanding of the content, correctly identifying machine learning, NLP, and transformers. However, it completely fails to meet the mandatory requirements: (1) the output is not a valid JSON array of strings, (2) it contains substantial additional commentary when only the JSON array should be provided, and (3) it includes inferred topics not explicitly mentioned in the passage. These are automatic-failure violations according to the extra_important_criteria."
+  },
+  {
+    "output": "# Topics in This Text\n\n## Primary Topics:\n1. **Neuroimaging & Brain Imaging**\n   - Functional magnetic resonance imaging (fMRI)\n   - Brain activation patterns\n\n2. **Cognitive Neuroscience**\n   - Prefrontal cortex function\n   - Dorsolateral prefrontal cortex (dlPFC)\n   - Metacognition (thinking about thinking)\n\n3. **Executive Function & Cognitive Control**\n   - How the brain manages cognitive processes\n   - Neural mechanisms of control\n\n## Secondary Topics:\n\n4. **Neuroscientific Theory**\n   - Critique of Information Processing Theory\n   - Distributed networks vs. localized modules\n   - References to Norman and Shallice's work\n\n5. **Philosophical/Historical Framework**\n   - Kuhn's paradigm shift framework\n   - Conceptual reconceptualization in neuroscience\n\n## Methodological Topics:\n\n6. **Statistical Analysis**\n   - Multiple comparisons correction\n   - Effect sizes (Cohen's d)\n   - Descriptive statistics (M, SD)\n\nThis text bridges **empirical neuroscience findings** with **theoretical frameworks** to argue for a paradigm shift in understanding how the brain controls cognition.",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Recent neuroimaging studies utilizing functional magnetic resonance imaging (fMRI) have demonstrated significant activation in the prefrontal cortex during metacognitive tasks (p < 0.05, corrected for multiple comparisons). Building on Kuhn's paradigm shift framework, researchers argue that this finding represents a fundamental reconceptualization of how cognitive control operates at the neural level. The dorsolateral prefrontal cortex (dlPFC) showed robust activation patterns across all 47 participants (M = 3.2, SD = 0.8), with effect sizes exceeding Cohen's d = 0.9. These results challenge the traditional Information Processing Theory and suggest that executive function involves distributed networks rather than localized modules, as previously hypothesized by Norman and Shallice."
+      },
+      "solution_criteria": [
+        "Extracted topics must include neuroimaging techniques and brain regions mentioned",
+        "Must capture theoretical frameworks and cognitive concepts referenced",
+        "Must handle acronyms (fMRI, dlPFC, M, SD) appropriately as part of topic identification",
+        "Output must be a valid JSON array of strings",
+        "Should identify at least 5-7 distinct topics from the passage"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a passage that includes acronyms, citations, and specialized terminology (e.g., 'fMRI', 'p < 0.05', 'Kuhn's paradigm shift') to verify handling of academic conventions and formatting"
+    },
+    "score": 2,
+    "reasoning": "While the solution identifies excellent topics and meets the secondary criteria for breadth and depth, it fundamentally fails all three mandatory requirements. The output must be a valid JSON array of strings (e.g., [\"fMRI\", \"Prefrontal Cortex\", ...]) containing only topic names without commentary, and nothing else. Instead, the solution provides a markdown-formatted document with headers, nested categorizations, and explanatory text. This is an automatic failure per the mandatory requirements specification."
+  }
+]

@@ -27,7 +27,7 @@ const generateUniqueIdeas = async ({
 
   const prompt = `
         Generate ${numCases} unique, diverse ideas for testing a prompt that accomplishes this task:
-        
+
         <task_description>
         ${taskDescription}
         </task_description>
@@ -38,10 +38,10 @@ const generateUniqueIdeas = async ({
         </prompt_inputs>
 
          Each idea should represent a distinct scenario or example that tests different aspects of the task.
-        
+
         Output Format:
         Provide your response as a structured JSON array where each item is a brief description of the idea.
-        
+
         Example:
         [
             "Testing with technical computer science terminology",
@@ -49,13 +49,15 @@ const generateUniqueIdeas = async ({
             "Testing with complex mathematical concepts",
             ...
         ]
-        
+
         Ensure each idea is:
         - Clearly distinct from the others
         - Relevant to the task description
         - Specific enough to guide generation of a full test case
         - Quick to solve without requiring extensive computation or multi-step processing
         - Solvable with no more than 400 tokens of output
+        - Each idea describes a passage whose topics are all explicitly stated in the text
+        - Each idea describes a different academic field or type of writing (e.g., empirical study, theoretical essay, review, methods paper)
 
         Remember, only generate ${numCases} unique ideas
     `;
@@ -122,7 +124,7 @@ const generateTestCases = async ({
         }
 
         IMPORTANT REQUIREMENTS:
-        - You MUST ONLY use these exact input keys in your prompt_inputs: ${allowedKeys}        
+        - You MUST ONLY use these exact input keys in your prompt_inputs: ${allowedKeys}
         - Do NOT add any additional keys to prompt_inputs
         - All keys listed in allowed_input_keys must be included in your response
         - Make the test case realistic and practically useful
@@ -134,6 +136,13 @@ const generateTestCases = async ({
         - Quick to solve without requiring extensive computation or multi-step processing
         - Solvable with no more than 400 tokens of output
         - DO NOT include any fields beyond those specified in the output format
+        - Every solution criterion must be objectively checkable by reading the output. Do not use vague words such as "appropriately", "consistently", "major", "comprehensive", "good", or "sufficient"
+        - Every solution criterion must be verifiable from the passage alone. Do not require inferred, implied, or background topics that are not stated in the passage
+        - Do not require exact keyword matches. Use wording like "includes a topic that refers to X" instead of "includes the exact term X"
+        - If a criterion sets a number of topics, use exactly "between 5 and 10 topics"
+        - Solution criteria must match the output format: the output must be a JSON array of strings with no text before or after it
+        - Each test case must contain at most 4 solution criteria
+        - Do not require statistical values, numbers, author names, or citations to be included as topics
 
         Here's an example of a sample input with an ideal output:
         <sample_input>
@@ -154,7 +163,7 @@ const generateTestCases = async ({
                 "content": "The transition to renewable energy encompasses numerous interdependent dimensions. Solar photovoltaic technology has seen dramatic cost reductions, with panel efficiency improving 24% since 2010 while manufacturing costs declined by 89%, making it economically competitive with fossil fuels in many markets. Concurrently, wind energy has evolved through innovative turbine designs featuring carbon-fiber composite blades and advanced control systems that increase energy capture by 35% in low-wind conditions."
             },
             "solution_criteria": [
-                "Includes all topics mentioned"   
+                "Includes all topics mentioned"
             ]
         }
         </ideal_output>
@@ -209,6 +218,14 @@ export const generateDataset = async ({
       await generateTestCases({ taskDescription, idea, promptInputsSpec }),
     );
     console.log(`Generated ${testCases.length}/${uniqueIdeas.length}`);
+  }
+
+  const banned = /appropriately|consistently|major|comprehensive|sufficient/i;
+  for (const tc of testCases) {
+    const bad = tc.solution_criteria.filter((c) => banned.test(c));
+    if (bad.length > 0 || tc.solution_criteria.length > 4) {
+      console.warn("Підозрілий кейс:", tc.scenario, bad);
+    }
   }
 
   if (path) {

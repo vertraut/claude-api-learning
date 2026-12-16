@@ -1,5 +1,5 @@
 import { writeFile } from "node:fs/promises";
-import { TestCase } from "../types";
+import { BaseTestCase } from "../types";
 import { runSinglePrompt, stripCodeFence } from "../../utils/anthropic";
 
 type Grade = {
@@ -9,12 +9,12 @@ type Grade = {
   score: number;
 };
 
-const gradeByModel = async ({
+const gradeByModel = async <T extends BaseTestCase>({
   testCase,
   output,
   extraCriteria,
 }: {
-  testCase: TestCase;
+  testCase: T;
   output: string;
   extraCriteria?: string;
 }): Promise<Grade> => {
@@ -68,6 +68,8 @@ const gradeByModel = async ({
     * Don't complain that the solution "only" meets the mandatory and secondary criteria. Solutions shouldn't go above and beyond - they should meet the exact listed criteria.
     * ANY violation of a mandatory requirement MUST result in a score of 3 or lower
     * The full 1-10 scale should be utilized - don't hesitate to give low scores when warranted
+    * The output is expected to select the most important topics within the requested range. Do NOT penalize omitting topics that are mentioned in the passage, as long as the listed criteria are met
+    * Penalize duplicate or overlapping topics, and topics that are variables, measures, or data types rather than concepts
 
     Output Format
     Provide your evaluation as a structured JSON object with the following fields, in this specific order:
@@ -90,18 +92,23 @@ const gradeByModel = async ({
   return JSON.parse(stripCodeFence(raw));
 };
 
-export const runEvaluation = async ({
+export const runEvaluation = async <T extends BaseTestCase>({
   runPromptFunction,
   dataset,
   extraCriteria,
   jsonOutputFile = "output.json",
 }: {
-  runPromptFunction: (testCase: TestCase) => Promise<string>;
-  dataset: TestCase[];
+  runPromptFunction: (testCase: T) => Promise<string>;
+  dataset: T[];
   extraCriteria?: string;
   jsonOutputFile?: string;
 }) => {
-  const results = [];
+  const results: {
+    output: string;
+    testCase: T;
+    score: number;
+    reasoning: string;
+  }[] = [];
 
   for (const testCase of dataset) {
     const output = await runPromptFunction(testCase);

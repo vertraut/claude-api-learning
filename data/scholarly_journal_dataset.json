@@ -1,0 +1,93 @@
+[
+  {
+    "prompt_inputs": {
+      "content": "This study examined cognitive biases in decision-making among 240 undergraduate participants (M age = 20.3 years, 58% female) using a between-subjects experimental design. We measured anchoring effects, confirmation bias, and availability heuristic through computerized tasks while recording reaction times and accuracy rates. Participants completed demographic questionnaires assessing socioeconomic status, prior exposure to statistics, and cognitive reflection test scores. Data were analyzed using multivariate ANOVA with Bonferroni corrections, followed by linear regression models to examine interactions between demographic variables and bias magnitude. Results revealed significant main effects for cognitive reflection (p < .001) but no significant gender differences in anchoring susceptibility. Post-hoc power analysis indicated adequate statistical power (1-β = .92) for detecting medium effect sizes."
+    },
+    "solution_criteria": [
+      "Includes a topic that refers to types of cognitive biases examined in the study",
+      "Includes a topic that refers to research design or experimental methodology",
+      "Includes a topic that refers to participant characteristics or demographic variables",
+      "Output is formatted as a valid JSON array of strings with no additional text"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with an empirical psychology study examining cognitive biases, participant demographics, and statistical analysis methods"
+  },
+  {
+    "prompt_inputs": {
+      "content": "Quantum entanglement represents a fundamental departure from classical physics, wherein two or more particles become correlated such that the quantum state of one particle cannot be described independently of the others, even when separated by arbitrary distances. This phenomenon intersects critically with wave-particle duality, the principle that all matter exhibits both wave-like and particle-like properties depending on the experimental context. The measurement problem emerges as central to interpreting quantum mechanics: the act of measurement fundamentally alters the system being measured, collapsing the wave function from a superposition of states into a definite eigenstate. These three pillars—entanglement, wave-particle duality, and measurement theory—constitute the foundation upon which modern quantum interpretations rest, challenging our intuitions about locality, determinism, and the nature of physical reality itself."
+    },
+    "solution_criteria": [
+      "Output is a valid JSON array of strings with no text before or after it",
+      "Includes a topic that refers to quantum entanglement and particle correlation",
+      "Includes a topic that refers to wave-particle duality or dual nature of matter",
+      "Includes a topic that refers to measurement, wave function collapse, or the measurement problem"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a theoretical physics passage discussing quantum entanglement, wave-particle duality, and measurement theory"
+  },
+  {
+    "prompt_inputs": {
+      "content": "Postcolonial literary scholarship has increasingly interrogated the relationship between narrative structure and the representation of colonized subjectivity. Edward Said's concept of Orientalism fundamentally challenged how Western authors construct and interpret non-Western cultures through narrative techniques that reinforce imperial hierarchies. Contemporary theorists examine how postcolonial authors employ fragmentation, non-linear storytelling, and unreliable narration to resist colonial epistemologies and reclaim narrative authority. The question of authorial intention versus reader interpretation remains contested, particularly when analyzing texts that deliberately subvert conventional narrative conventions to articulate resistant counter-narratives against hegemonic colonial discourse."
+    },
+    "solution_criteria": [
+      "Output is a valid JSON array of strings with no additional text before or after",
+      "Includes between 5 and 10 topics extracted from the passage",
+      "Includes a topic that refers to narrative structure or narrative techniques",
+      "Includes a topic that refers to postcolonial theory or postcolonialism"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a humanities literature review analyzing postcolonial theory, narrative techniques, and author interpretation"
+  },
+  {
+    "prompt_inputs": {
+      "content": "Protein extraction was performed using mechanical disruption followed by buffer-assisted solubilization at 4°C. The resulting crude extract was subjected to size-exclusion chromatography on a Sephadex G-75 column to achieve initial purification and buffer exchange into 50 mM Tris-HCl. Subsequent ion-exchange chromatography using a Resource Q anion-exchanger provided further fractionation based on charge properties. Purified protein fractions were analyzed using UV-visible spectroscopy at 280 nm to quantify protein concentration by absorbance measurements. Mass spectrometry analysis confirmed molecular weight and identified post-translational modifications. Finally, sodium dodecyl sulfate polyacrylamide gel electrophoresis was employed to validate protein homogeneity and purity across all purification steps."
+    },
+    "solution_criteria": [
+      "Output is a valid JSON array of strings with no additional text before or after",
+      "Includes between 5 and 10 topics",
+      "Includes a topic that refers to protein extraction methods",
+      "Includes topics that refer to both chromatography techniques and spectroscopy-based analysis methods mentioned in the passage"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with a biomedical methods paper describing protein extraction, chromatography, spectroscopy, and validation procedures"
+  },
+  {
+    "prompt_inputs": {
+      "content": "This study examines the relationship between price elasticity and consumer behavior in competitive markets using econometric regression modeling. We analyze how consumers respond to price changes across different product categories and income levels, employing ordinary least squares regression to estimate demand functions. The empirical results reveal significant variations in price elasticity coefficients, with luxury goods displaying higher elasticity than necessities. Our findings contribute to understanding market equilibrium dynamics and inform pricing strategies for firms operating in environments where consumer sensitivity to price fluctuations directly impacts market clearing conditions and overall economic welfare."
+    },
+    "solution_criteria": [
+      "Output is a valid JSON array of strings with no additional text before or after",
+      "Includes a topic that refers to price elasticity",
+      "Includes a topic that refers to consumer behavior or demand",
+      "Includes between 5 and 10 topics extracted from the passage"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with an economics research abstract covering market equilibrium, price elasticity, consumer behavior, and regression modeling"
+  },
+  {
+    "prompt_inputs": {
+      "content": "Recent studies demonstrate that enhanced forest management practices significantly improve carbon sequestration rates while maintaining ecosystem resilience in the face of climate change. Tropical rainforests, which contain approximately 50% of global terrestrial species, face unprecedented pressure from deforestation and warming temperatures. Carbon sequestration through reforestation initiatives shows promise in offsetting anthropogenic emissions, though policy frameworks must balance conservation goals with economic development needs. Ecosystem resilience—the capacity of natural systems to recover from disturbances—depends critically on biodiversity preservation and habitat connectivity. Climate change impacts including altered precipitation patterns and increased heat stress directly threaten both carbon storage potential and species survival rates. Integrated policy approaches combining international climate agreements, national environmental regulations, and local community engagement appear essential for achieving sustainable outcomes in vulnerable regions."
+    },
+    "solution_criteria": [
+      "Output is a valid JSON array of strings with no additional text before or after",
+      "Includes between 5 and 10 topics extracted from the passage",
+      "Includes a topic referring to carbon sequestration or carbon storage",
+      "Includes a topic referring to ecosystem resilience, biodiversity, or habitat connectivity"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with an environmental science passage addressing climate change, carbon sequestration, ecosystem resilience, and policy implications"
+  },
+  {
+    "prompt_inputs": {
+      "content": "This study investigates the application of finite element analysis to predict stress distributions in composite materials under complex loading conditions. The research integrates computational simulation techniques with experimental validation to optimize structural design for aerospace applications. Advanced meshing strategies and material property characterization were employed to improve numerical accuracy. The methodology demonstrates how finite element modeling can reduce physical prototyping requirements while enhancing structural performance through iterative design refinement. Computational efficiency was achieved by implementing parallel processing algorithms and adaptive mesh refinement techniques. Results indicate that this integrated approach to materials science and structural analysis significantly improves the reliability of engineering predictions."
+    },
+    "solution_criteria": [
+      "Output is a valid JSON array of strings with no additional text before or after",
+      "Includes between 5 and 10 topics extracted from the passage",
+      "Includes a topic that refers to finite element analysis or finite element modeling",
+      "Includes a topic that refers to computational methods or simulation techniques"
+    ],
+    "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+    "scenario": "Testing with an engineering technical paper explaining finite element analysis, materials science, structural design, and computational simulation"
+  }
+]

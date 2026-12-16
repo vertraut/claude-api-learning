@@ -1,0 +1,128 @@
+[
+  {
+    "output": "[\n  \"behavioral economics\",\n  \"rational actor assumptions\",\n  \"psychological insights\",\n  \"economic modeling\",\n  \"consumer spending patterns\",\n  \"socioeconomic strata\",\n  \"loss aversion\",\n  \"purchasing decisions\",\n  \"income level\",\n  \"sociological analysis\",\n  \"social capital\",\n  \"peer influence networks\",\n  \"risk preferences\",\n  \"market participation\",\n  \"group dynamics\",\n  \"institutional contexts\",\n  \"psychological mechanisms\",\n  \"economic incentive structures\",\n  \"sociological frameworks\",\n  \"financial decision-making\"\n]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Recent interdisciplinary research demonstrates how behavioral economics challenges traditional rational actor assumptions by incorporating psychological insights into economic modeling. A longitudinal study examined consumer spending patterns across socioeconomic strata, revealing that loss aversion—a key psychological construct—significantly influences purchasing decisions independent of income level. Simultaneously, sociological analysis of these cohorts identified how social capital and peer influence networks mediate the relationship between individual risk preferences and market participation, suggesting that economic behavior cannot be fully explained without understanding group dynamics and institutional contexts. These findings underscore the necessity of integrating psychological mechanisms, economic incentive structures, and sociological frameworks to develop comprehensive models of human financial decision-making."
+      },
+      "solution_criteria": [
+        "Extracts topics from at least three distinct academic disciplines (psychology, economics, and sociology)",
+        "Returns output as a JSON array of strings",
+        "Captures major concepts including behavioral economics, psychological constructs, consumer behavior, socioeconomic analysis, and social dynamics",
+        "Avoids including non-topical words or phrases that are merely connective language"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with interdisciplinary content mixing multiple academic fields (psychology, economics, and sociology) to verify accurate topic extraction across domains"
+    },
+    "score": 9,
+    "reasoning": "The solution fully satisfies all mandatory requirements: it presents a valid JSON array of strings containing topics from the article, with no extra commentary beyond the array structure. It meets all secondary criteria by extracting topics from psychology, economics, and sociology; capturing major concepts including behavioral economics, psychological constructs, consumer behavior, socioeconomic analysis, and social dynamics; and avoiding purely connective language. The extraction is thorough and well-balanced across disciplines. Minor redundancy and one marginally connective phrase prevent a perfect score, but these are negligible issues that don't undermine the core quality of the solution."
+  },
+  {
+    "output": "[\n  \"photocatalytic degradation\",\n  \"organic pollutants\",\n  \"titanium dioxide nanoparticles\",\n  \"UV irradiation\",\n  \"electron-hole pairs\",\n  \"redox reactions\",\n  \"band gap energy\",\n  \"photoexcitation\",\n  \"charge carrier recombination\",\n  \"dopant concentrations\",\n  \"crystal phase composition\",\n  \"anatase\",\n  \"rutile polymorphs\",\n  \"surface hydroxyl groups\",\n  \"lattice defects\",\n  \"adsorption\",\n  \"contaminants\",\n  \"pseudo-first-order rate equations\",\n  \"Langmuir-Hinshelwood isotherm\"\n]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "The photocatalytic degradation of organic pollutants via titanium dioxide nanoparticles involves excitation of electrons from the valence band to the conduction band upon UV irradiation, generating electron-hole pairs that subsequently participate in redox reactions. The band gap energy of TiO2 (3.2 eV) determines the wavelength threshold for photoexcitation, while the charge carrier recombination rate is significantly influenced by dopant concentrations and crystal phase composition—namely, the relative proportions of anatase and rutile polymorphs. Surface hydroxyl group density and lattice defects act as active sites for the adsorption of contaminants, with kinetic parameters following pseudo-first-order rate equations under conditions of Langmuir-Hinshelwood isotherm behavior."
+      },
+      "solution_criteria": [
+        "Extracts all distinct domain-specific technical terms as separate topics (e.g., 'photocatalytic degradation', 'electron-hole pairs', 'band gap energy', 'charge carrier recombination', 'anatase', 'rutile', 'Langmuir-Hinshelwood isotherm')",
+        "Returns output as a JSON array of strings",
+        "Includes physics/chemistry terminology and compound concepts that represent unique topics within the passage"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with highly technical jargon-dense passage from physics or chemistry to ensure domain-specific terminology is properly identified as distinct topics"
+    },
+    "score": 8,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings with topics only and no extra commentary. It successfully extracts most distinct domain-specific technical terms and compound concepts representing unique topics. However, there are minor omissions (TiO2 as a specific chemical entity, 'rutile' individually, 'polymorphs' as a concept) that represent gaps in comprehensiveness. These are secondary deficiencies—the solution is fundamentally sound and captures the overwhelming majority of extractable topics with appropriate granularity and technical accuracy."
+  },
+  {
+    "output": "[\n  \"organizational hierarchies\",\n  \"information flow\",\n  \"crisis management\",\n  \"flat organizational structures\",\n  \"emergency response\",\n  \"senior management\",\n  \"accountability\",\n  \"decision-making authority\",\n  \"communication channels\",\n  \"formalized protocols\",\n  \"bureaucratic processes\",\n  \"adaptive behavior\",\n  \"trust\",\n  \"psychological safety\",\n  \"organizational culture\",\n  \"operational effectiveness\",\n  \"high-pressure situations\"\n]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "The study examined how organizational hierarchies influence information flow during crisis management. Teams with flatter structures responded 40% faster to emergencies, though senior management expressed concerns about accountability and decision-making authority. When communication channels were formalized through established protocols, response times increased paradoxically, suggesting that rigid bureaucratic processes may inhibit adaptive behavior. The research participants noted that trust among team members and psychological safety were correlated with willingness to escalate concerns through proper channels, implying that organizational culture fundamentally shapes operational effectiveness during high-pressure situations."
+      },
+      "solution_criteria": [
+        "Extracts all explicitly mentioned topics (organizational hierarchies, information flow, crisis management, team structure, communication channels, decision-making, protocols, accountability)",
+        "Identifies implicit topics requiring inference such as organizational culture, psychological safety, trust, adaptive behavior, and operational effectiveness",
+        "Returns output as a JSON array of strings",
+        "Contains at least 10 distinct topics combining both explicit and inferred concepts"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a passage containing implicit topics that require inference rather than direct mention to evaluate if the prompt extracts both explicit and implicit concepts"
+    },
+    "score": 10,
+    "reasoning": "The solution fully satisfies all mandatory requirements: it delivers a valid JSON array of strings with topics only (no commentary), contains 17 distinct topics combining both explicit mentions and required inferences, and exceeds the minimum 10-topic threshold. All eight explicitly required topics are present (organizational hierarchies, information flow, crisis management, team structure via flat structures, communication channels, decision-making, protocols, accountability). Critical inferred topics like organizational culture, psychological safety, trust, adaptive behavior, and operational effectiveness are all included. The extraction is thorough and meets the secondary criteria effectively. Minor redundancy in related concepts does not substantially diminish the overall quality of the extraction."
+  },
+  {
+    "output": "[\n  \"Renaissance humanist movement\",\n  \"European intellectual life\",\n  \"Medici family patronage\",\n  \"Classical texts rediscovery\",\n  \"Lorenzo de' Medici\",\n  \"Florence\",\n  \"Perspective in art\",\n  \"Anatomical study\",\n  \"Fall of Constantinople\",\n  \"Greek scholars migration\",\n  \"Greek manuscripts\",\n  \"Studia humanitatis\",\n  \"Patronage systems\",\n  \"Textual transmission\",\n  \"Artistic experimentation\",\n  \"Protestant Reformation\",\n  \"Theological challenges\",\n  \"Scientific Revolution\",\n  \"Methodological innovations\",\n  \"University\",\n  \"Monastery\",\n  \"Princely court\"\n]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "The Renaissance humanist movement fundamentally reshaped European intellectual life through the patronage of figures like the Medici family and the rediscovery of classical texts. Lorenzo de' Medici's support for scholars and artists in Florence catalyzed innovations in perspective and anatomical study, while simultaneously, the fall of Constantinople in 1453 prompted Greek scholars to migrate westward, bringing manuscripts that would inform the studia humanitatis. This convergence of patronage systems, textual transmission, and artistic experimentation created the conditions for both the Protestant Reformation's theological challenges and the Scientific Revolution's methodological innovations, though these movements operated through distinct institutional channels—the university, the monastery, and the princely court."
+      },
+      "solution_criteria": [
+        "Extracted topics must include key historical figures and movements mentioned (Renaissance, Medici, Lorenzo de' Medici, Greek scholars, Protestant Reformation, Scientific Revolution)",
+        "Extracted topics must include major historical events and places (fall of Constantinople, Florence)",
+        "Extracted topics must include intellectual and cultural concepts discussed (humanism, patronage, classical texts, perspective, anatomy, theology, methodology)",
+        "Output must be formatted as a JSON array of strings",
+        "No topics should be invented that do not appear in the passage"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a humanities passage discussing historical events and figures to assess topic extraction from narrative-heavy, non-quantitative scholarly writing"
+    },
+    "score": 9,
+    "reasoning": "The solution fully satisfies all mandatory requirements: it provides a valid JSON array of strings containing topics from the article, with no extra commentary, and nothing appears to be invented. It meets all secondary criteria by including required historical figures (Lorenzo de' Medici, Medici family, Greek scholars), movements (Renaissance humanist movement, Protestant Reformation, Scientific Revolution), events and places (Fall of Constantinople, Florence), and intellectual concepts (patronage, classical texts, perspective, anatomy, studia humanitatis, methodology). The extraction is thorough and accurate to the source material."
+  },
+  {
+    "output": "[\n  \"Machine learning\",\n  \"Artificial intelligence\",\n  \"Data analysis\",\n  \"Deep learning models\",\n  \"Neural networks\",\n  \"Pattern recognition\",\n  \"AI systems\",\n  \"Machine learning algorithms\",\n  \"Large datasets\",\n  \"Computational challenges\",\n  \"Neural network architectures\",\n  \"Statistical methods\",\n  \"Hybrid approaches\",\n  \"Data science\",\n  \"Classical analysis\",\n  \"AI-driven solutions\",\n  \"Intelligent algorithms\",\n  \"Computer vision\",\n  \"Natural language processing\",\n  \"Predictive modeling\",\n  \"Deep learning frameworks\"\n]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Machine learning and artificial intelligence have revolutionized data analysis, with deep learning models and neural networks enabling unprecedented pattern recognition capabilities. These AI systems and machine learning algorithms excel at processing large datasets, though computational challenges persist in scaling neural network architectures. The intersection of artificial intelligence techniques with traditional statistical methods has created hybrid approaches to data science, where machine learning models augment classical analysis. Furthermore, AI-driven solutions and intelligent algorithms continue to advance computer vision tasks, natural language processing applications, and predictive modeling using deep learning frameworks."
+      },
+      "solution_criteria": [
+        "Extracted topics are returned as a JSON array of strings",
+        "Redundant or highly overlapping topics (e.g., 'machine learning' vs 'machine learning algorithms', 'artificial intelligence' vs 'AI') are consolidated or deduplicated appropriately",
+        "Semantic duplicates (e.g., 'neural networks' and 'deep learning') are handled consistently without excessive repetition",
+        "Core distinct topics are captured (e.g., machine learning, artificial intelligence, data analysis, neural networks, computational challenges, computer vision, natural language processing)"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a passage containing redundant or overlapping concepts to verify the prompt handles duplicate topics and semantic similarity appropriately"
+    },
+    "score": 5,
+    "reasoning": "The solution technically satisfies all mandatory requirements—it is valid JSON containing only topic strings with no commentary. However, it significantly fails the secondary criterion requiring deduplication and consolidation of redundant/overlapping topics. The solution contains at least 6-7 highly overlapping variations on 'machine learning' and 'artificial intelligence' concepts, and multiple deep learning variations. While comprehensive, this violates the explicit requirement to consolidate 'machine learning' vs 'machine learning algorithms' and similar patterns. A properly deduplicated solution would reduce ~21 items to approximately 15-16 distinct core topics."
+  },
+  {
+    "output": "[\n  \"machine learning\",\n  \"natural language processing\",\n  \"transformer architectures\",\n  \"text classification\"\n]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Recent advances in machine learning have improved natural language processing capabilities. The application of transformer architectures to text classification tasks has demonstrated superior performance compared to previous methods."
+      },
+      "solution_criteria": [
+        "Extracted topics must include machine learning, natural language processing, and transformer architectures",
+        "No topics should be hallucinated or inferred beyond what is explicitly stated in the passage",
+        "Output must be a valid JSON array of strings"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a brief, minimalist passage (2-3 sentences) to ensure the prompt can extract meaningful topics even from very limited content without hallucinating"
+    },
+    "score": 10,
+    "reasoning": "The solution perfectly meets all mandatory requirements: it is a valid JSON array of strings containing only topics explicitly mentioned in the passage, with no extra commentary or hallucinations. The three required topics (machine learning, natural language processing, transformer architectures) are all present, and the additional topic 'text classification' is also explicitly stated in the original text. The output format is exactly as specified with nothing but the JSON array."
+  },
+  {
+    "output": "[\n  \"functional magnetic resonance imaging (fMRI)\",\n  \"prefrontal cortex\",\n  \"metacognitive tasks\",\n  \"Kuhn's paradigm shift framework\",\n  \"cognitive control\",\n  \"dorsolateral prefrontal cortex (dlPFC)\",\n  \"Information Processing Theory\",\n  \"executive function\",\n  \"distributed networks\",\n  \"neural activation patterns\",\n  \"statistical analysis\",\n  \"neuroscience\"\n]",
+    "testCase": {
+      "prompt_inputs": {
+        "content": "Recent neuroimaging studies utilizing functional magnetic resonance imaging (fMRI) have demonstrated significant activation in the prefrontal cortex during metacognitive tasks (p < 0.05, corrected for multiple comparisons). Building on Kuhn's paradigm shift framework, researchers argue that this finding represents a fundamental reconceptualization of how cognitive control operates at the neural level. The dorsolateral prefrontal cortex (dlPFC) showed robust activation patterns across all 47 participants (M = 3.2, SD = 0.8), with effect sizes exceeding Cohen's d = 0.9. These results challenge the traditional Information Processing Theory and suggest that executive function involves distributed networks rather than localized modules, as previously hypothesized by Norman and Shallice."
+      },
+      "solution_criteria": [
+        "Extracted topics must include neuroimaging techniques and brain regions mentioned",
+        "Must capture theoretical frameworks and cognitive concepts referenced",
+        "Must handle acronyms (fMRI, dlPFC, M, SD) appropriately as part of topic identification",
+        "Output must be a valid JSON array of strings",
+        "Should identify at least 5-7 distinct topics from the passage"
+      ],
+      "task_description": "Extract topics out of a passage of text from a scholarly article into a JSON array of strings",
+      "scenario": "Testing with a passage that includes acronyms, citations, and specialized terminology (e.g., 'fMRI', 'p < 0.05', 'Kuhn's paradigm shift') to verify handling of academic conventions and formatting"
+    },
+    "score": 9,
+    "reasoning": "The solution meets all mandatory requirements: it is a valid JSON array of strings containing topics, with no extra commentary, and identifies 12 distinct topics well exceeding the 5-7 minimum. It successfully captures neuroimaging techniques (fMRI), brain regions (prefrontal cortex, dlPFC), theoretical frameworks (Kuhn's paradigm shift, Information Processing Theory), and cognitive concepts (metacognition, executive function, cognitive control, distributed networks). The acronym handling is correct, integrating them naturally into topic labels. Minor weakness: 'neural activation patterns' and 'neuroscience' are inferred concepts rather than explicitly stated in the text, and 'statistical analysis' is somewhat peripheral. Despite these minor issues, the solution comprehensively addresses all criteria."
+  }
+]
