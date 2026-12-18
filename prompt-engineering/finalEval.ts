@@ -31,7 +31,7 @@ const runPrompt = async (testCase: FinalTestCase) => {
     </ideal_output>
   `;
 
-  const result = await runSinglePrompt(prompt);
+  const result = await runSinglePrompt({ prompt });
   return stripCodeFence(result);
 };
 

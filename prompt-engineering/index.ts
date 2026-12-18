@@ -57,7 +57,7 @@ const runPrompt = async (testCase: TestCase) => {
     This example meal plan is well-structured, provides detailed information on food choices and quantities, and aligns with the athlete's goals and restrictions.
   `;
 
-  const result = await runSinglePrompt(prompt);
+  const result = await runSinglePrompt({ prompt });
   return stripCodeFence(result);
 };
 

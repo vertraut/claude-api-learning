@@ -88,7 +88,7 @@ const gradeByModel = async <T extends BaseTestCase>({
     }
   `;
 
-  const raw = await runSinglePrompt(evalPrompt);
+  const raw = await runSinglePrompt({ prompt: evalPrompt });
   return JSON.parse(stripCodeFence(raw));
 };
 

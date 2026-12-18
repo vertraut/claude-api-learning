@@ -45,7 +45,7 @@ const gradeByModel = (testCase: TestCase, output: string) => {
     }}
   `;
 
-  return runSinglePrompt(prompt);
+  return runSinglePrompt({ prompt });
 };
 
 const runPrompt = async (test_case: TestCase) => {
@@ -60,7 +60,7 @@ const runPrompt = async (test_case: TestCase) => {
     * Do not add any comments or commentary or explanation
   `;
 
-  const promtResult = await runSinglePrompt(prompt);
+  const promtResult = await runSinglePrompt({ prompt });
 
   return stripCodeFence(promtResult);
 };

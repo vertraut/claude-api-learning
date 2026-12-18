@@ -65,7 +65,7 @@ const generateUniqueIdeas = async ({
   const systemPrompt =
     "You are a test scenario designer specialized in creating diverse, unique testing scenarios.";
 
-  const res = await runSinglePrompt(prompt, systemPrompt);
+  const res = await runSinglePrompt({ prompt, systemPrompt });
 
   const ideas: unknown = JSON.parse(stripCodeFence(res));
 
@@ -173,7 +173,7 @@ const generateTestCases = async ({
   const systemPrompt =
     "You are a test case creator specializing in designing evaluation scenarios.";
 
-  const res = await runSinglePrompt(prompt, systemPrompt);
+  const res = await runSinglePrompt({ prompt, systemPrompt });
   const parsed: unknown = JSON.parse(stripCodeFence(res));
 
   if (

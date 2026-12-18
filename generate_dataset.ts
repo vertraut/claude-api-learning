@@ -26,7 +26,7 @@ Please generate 3 objects.
 `;
 
 const generate_dataset = async (prompt: string) => {
-  return runSinglePrompt(prompt);
+  return runSinglePrompt({ prompt });
 };
 
 const res = await generate_dataset(prompt);
