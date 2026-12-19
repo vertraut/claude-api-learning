@@ -7,6 +7,7 @@ type CreateMessageParams = {
   system?: string;
   model?: string;
   stop_sequences?: string[];
+  tools?: Anthropic.Tool[];
 };
 
 const client = new Anthropic();
@@ -14,13 +15,13 @@ const client = new Anthropic();
 export const addMessage = ({
   messages,
   role,
-  text,
+  content,
 }: {
   messages: Anthropic.MessageParam[];
   role: Role;
-  text: string;
+  content: string;
 }) => {
-  messages.push({ role, content: text });
+  messages.push({ role, content });
 };
 
 export const createMessage = ({
@@ -28,6 +29,7 @@ export const createMessage = ({
   system = "",
   model = "claude-haiku-4-5",
   stop_sequences = [],
+  tools = [],
 }: CreateMessageParams) =>
   client.messages.create({
     model,
@@ -35,6 +37,7 @@ export const createMessage = ({
     messages,
     system,
     stop_sequences,
+    tools,
   });
 
 export const createStream = ({
@@ -42,6 +45,7 @@ export const createStream = ({
   system = "",
   model = "claude-haiku-4-5",
   stop_sequences = [],
+  tools,
 }: CreateMessageParams) =>
   client.messages.stream({
     model,
@@ -49,6 +53,7 @@ export const createStream = ({
     messages,
     system,
     stop_sequences,
+    tools,
   });
 
 export const getTextFromMessage = (message: Anthropic.Message): string =>
@@ -65,7 +70,7 @@ export const runSinglePrompt = async ({
 }) => {
   const messages: Anthropic.MessageParam[] = [];
 
-  addMessage({ messages, role: "user", text: prompt });
+  addMessage({ messages, role: "user", content: prompt });
 
   const res = await createMessage({ messages, system: systemPrompt });
 
