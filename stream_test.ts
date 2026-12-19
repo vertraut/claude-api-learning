@@ -6,7 +6,7 @@ const messages: Anthropic.MessageParam[] = [];
 addMessage({
   messages,
   role: "user",
-  text: "Tell me about the frontend engineering role",
+  content: "Tell me about the frontend engineering role",
 });
 
 const stream = await createStream({

@@ -28,9 +28,9 @@ while (true) {
 
   if (!userInpiut.trim()) continue;
 
-  addMessage({ messages, role: "user", text: userInpiut });
+  addMessage({ messages, role: "user", content: userInpiut });
   const answer = await chat(messages, systemPrompt);
   console.log("Claude: ", answer);
-  addMessage({ messages, role: "assistant", text: answer });
+  addMessage({ messages, role: "assistant", content: answer });
 }
 rl.close();
