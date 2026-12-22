@@ -12,16 +12,30 @@ type CreateMessageParams = {
 
 const client = new Anthropic();
 
+type MessageInput =
+  | string
+  | Anthropic.Message
+  | Anthropic.ContentBlockParam[]
+  | Anthropic.ToolResultBlockParam[];
+
+const getContent = (
+  message: MessageInput,
+): Anthropic.MessageParam["content"] => {
+  if (typeof message === "string") return message;
+  if (Array.isArray(message)) return message;
+  return message.content;
+};
+
 export const addMessage = ({
   messages,
   role,
-  content,
+  message,
 }: {
   messages: Anthropic.MessageParam[];
-  role: Role;
-  content: string;
+  role: "user" | "assistant";
+  message: MessageInput;
 }) => {
-  messages.push({ role, content });
+  messages.push({ role, content: getContent(message) });
 };
 
 export const createMessage = ({
@@ -70,7 +84,7 @@ export const runSinglePrompt = async ({
 }) => {
   const messages: Anthropic.MessageParam[] = [];
 
-  addMessage({ messages, role: "user", content: prompt });
+  addMessage({ messages, role: "user", message: prompt });
 
   const res = await createMessage({ messages, system: systemPrompt });
 

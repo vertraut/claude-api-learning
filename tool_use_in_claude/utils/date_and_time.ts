@@ -2,8 +2,9 @@ import type { Anthropic } from "@anthropic-ai/sdk";
 
 export function getCurrentDateTime(
   format: string = "YYYY-MM-DD HH:mm:ss",
-  date: Date = new Date(),
 ): string {
+  const date: Date = new Date();
+
   if (format.trim() === "") {
     throw Error("Date format cannot be emty");
   }
