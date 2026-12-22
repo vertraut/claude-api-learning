@@ -7,7 +7,6 @@ import {
   getTextFromMessage,
 } from "./utils/anthropic";
 
-const model = "claude-haiku-4-5";
 const systemPrompt = `You are a JS engineer who writes very consise code`;
 
 const rl = readline.createInterface({
@@ -28,9 +27,9 @@ while (true) {
 
   if (!userInpiut.trim()) continue;
 
-  addMessage({ messages, role: "user", content: userInpiut });
+  addMessage({ messages, role: "user", message: userInpiut });
   const answer = await chat(messages, systemPrompt);
   console.log("Claude: ", answer);
-  addMessage({ messages, role: "assistant", content: answer });
+  addMessage({ messages, role: "assistant", message: answer });
 }
 rl.close();
