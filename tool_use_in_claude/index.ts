@@ -1,5 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
-import { addMessage, createMessage, runSinglePrompt } from "../utils/anthropic";
+import { addMessage } from "../utils/anthropic";
 import { runConversation } from "./conversation";
 
 const messages: Anthropic.MessageParam[] = [];
@@ -8,7 +8,7 @@ addMessage({
   messages,
   role: "user",
   message:
-    "What is the current time in HH:MM format? Also, what is the current time in SS format.",
+    "Set a reminder for my doctors appointment. Its 177 days aftern Jan 1st, 2050",
 });
 
 runConversation(messages);

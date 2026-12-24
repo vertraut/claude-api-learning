@@ -1,11 +1,27 @@
 import Anthropic from "@anthropic-ai/sdk";
-import { getCurrentDateTime } from "./date_and_time";
+import {
+  addDurationToDatetime,
+  getCurrentDateTime,
+  TimeUnit,
+} from "./date_and_time";
+import { setReminder } from "./reminder";
 
 type ToolInput = Record<string, unknown>;
 
 const tools: Record<string, (input: ToolInput) => string> = {
   getCurrentDateTime: (input) =>
     getCurrentDateTime(input.format as string | undefined),
+  addDurationToDatetime: (input) =>
+    addDurationToDatetime(
+      input.datetime as string | undefined,
+      input.duration as number | undefined,
+      input.unit as TimeUnit | undefined,
+    ),
+  setReminder: (input) =>
+    setReminder(
+      input.content as string | undefined,
+      input.timestamp as string | undefined,
+    ),
 };
 
 const runTool = (name: string, input: ToolInput): string => {

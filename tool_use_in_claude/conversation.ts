@@ -6,8 +6,12 @@ import {
   createMessage,
   getTextFromMessage,
 } from "../utils/anthropic";
-import { getCurrentDateTimeSchema } from "./utils/date_and_time";
+import {
+  addDurationToDatetimeSchema,
+  getCurrentDateTimeSchema,
+} from "./utils/date_and_time";
 import runTools from "./utils/executeTool";
+import { setReminderSchema } from "./utils/reminder";
 
 const rl = readline.createInterface({
   input,
@@ -27,7 +31,11 @@ const chat = async ({
   return message;
 };
 
-const tools = [getCurrentDateTimeSchema];
+const tools = [
+  getCurrentDateTimeSchema,
+  addDurationToDatetimeSchema,
+  setReminderSchema,
+];
 
 export const runConversation = async (messages: Anthropic.MessageParam[]) => {
   while (true) {
